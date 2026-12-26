@@ -1,0 +1,534 @@
+Đuổi hình bắt chữ|Hãy ghép hai hình để tìm tên một loài vật.|Cá ngựa
+Địa lý|Thành phố nào được mệnh danh là thành phố ngàn hoa?|Đà Lạt
+Tục ngữ|Có công mài sắt, có ngày …|Nên kim
+Đố mẹo|Cái gì càng lấy đất ra thì càng lớn?|Cái hố|Hố
+Tính nhanh|12 × 5 − 15 = ?|45|Bốn mươi lăm
+Thiên nhiên|Loài chim nào lớn nhất thế giới hiện nay?|Đà điểu|Đà điểu châu Phi
+Địa lý|Thủ đô của Nhật Bản là thành phố nào?|Tokyo|Tô Ki Ô
+Văn học|Ai là tác giả của Truyện Kiều?|Nguyễn Du
+Ô chữ|Sắp xếp các chữ để tạo tên một màu. G • N • À • V|Vàng
+Đố vui|Quả gì có nhiều mắt nhưng không nhìn thấy?|Quả dứa|Dứa|Thơm|Khóm|Quả thơm|Quả khóm
+Tục ngữ|Uống nước nhớ …|Nguồn
+Khoa học|Hành tinh nào gần Mặt Trời nhất?|Sao Thủy|Thủy tinh
+Tính nhanh|Một giờ rưỡi bằng bao nhiêu phút?|90|90 phút|Chín mươi
+Lịch sử|Ai dời đô từ Hoa Lư ra Thăng Long năm 1010?|Lý Công Uẩn|Lý Thái Tổ
+Địa lý|Đỉnh núi cao nhất Việt Nam tên là gì?|Fansipan|Phan Xi Păng|Phan Si Păng
+Văn học|Ai viết Dế Mèn phiêu lưu ký?|Tô Hoài
+Tục ngữ|Gần mực thì đen, gần đèn thì …|Sáng
+Đố mẹo|Tháng nào trong năm ngắn nhất tính theo số ngày?|Tháng hai|Tháng 2|2
+Thiên nhiên|Con vật nào có chiếc cổ dài nhất trên cạn?|Hươu cao cổ
+Khoa học|Nước tinh khiết đóng băng ở bao nhiêu độ C dưới áp suất thường?|0|0 độ|0 độ C|Không
+Tính nhanh|7 × 8 + 4 = ?|60|Sáu mươi
+Địa lý|Nước nào có hình dáng giống chiếc ủng ở châu Âu?|Ý|Italia|Italy|Nước Ý
+Văn học|Chí Phèo là nhân vật của nhà văn nào?|Nam Cao
+Tục ngữ|Ăn quả nhớ kẻ …|Trồng cây
+Khoa học|Bộ phận nào bơm máu đi khắp cơ thể người?|Tim|Trái tim|Quả tim
+Đố vui|Con gì đầu dê mình ốc?|Con dốc|Dốc
+Địa lý|Thủ đô của Thái Lan là gì?|Bangkok|Băng Cốc
+Tính nhanh|Một tá rưỡi có bao nhiêu chiếc?|18|Mười tám
+Thiên nhiên|Loài thú nào có khả năng bay chủ động như chim?|Dơi|Con dơi
+Tục ngữ|Lá lành đùm …|Lá rách
+Tục ngữ|Một cây làm chẳng nên non, ba cây chụm lại nên …|hòn núi cao
+Tục ngữ|Đi một ngày đàng, học một …|sàng khôn
+Tục ngữ|Có chí thì …|nên
+Tục ngữ|Tốt gỗ hơn …|tốt nước sơn
+Tục ngữ|Đói cho sạch, rách cho …|thơm
+Tục ngữ|Một con ngựa đau, cả tàu …|bỏ cỏ
+Tục ngữ|Thương người như thể …|thương thân
+Tục ngữ|Chớ thấy sóng cả mà ngã …|tay chèo
+Tục ngữ|Cái khó ló …|cái khôn
+Tục ngữ|Có làm thì mới …|có ăn
+Tục ngữ|Một miếng khi đói bằng một gói khi …|no
+Tục ngữ|Lời nói chẳng mất tiền mua, lựa lời mà nói cho …|vừa lòng nhau
+Tục ngữ|Một điều nhịn, chín điều …|lành
+Tục ngữ|Mưa dầm thấm …|lâu
+Tục ngữ|Tấc đất tấc …|vàng
+Tục ngữ|Không thầy đố mày …|làm nên
+Tục ngữ|Học ăn, học nói, học gói, học …|mở
+Tục ngữ|Một mặt người bằng mười mặt …|của
+Tục ngữ|Kiến tha lâu cũng đầy …|tổ
+Tục ngữ|Bầu ơi thương lấy bí cùng, tuy rằng khác giống nhưng chung một …|giàn
+Tục ngữ|Anh em như thể tay …|chân
+Tục ngữ|Có mới nới …|cũ
+Tục ngữ|Tre già măng …|mọc
+Tục ngữ|Lửa thử vàng, gian nan thử …|sức
+Tục ngữ|Đất lành chim …|đậu
+Tục ngữ|Thuốc đắng dã …|tật
+Tục ngữ|Một nụ cười bằng mười thang thuốc …|bổ
+Tục ngữ|Ăn trông nồi, ngồi trông …|hướng
+Tục ngữ|Ở hiền gặp …|lành
+Tục ngữ|Người đẹp vì lụa, lúa tốt vì …|phân
+Tục ngữ|Chân cứng đá …|mềm
+Tục ngữ|Góp gió thành …|bão
+Tục ngữ|Đoàn kết thì sống, chia rẽ thì …|chết
+Tục ngữ|Nước chảy đá …|mòn
+Tục ngữ|Cây ngay không sợ chết …|đứng
+Tục ngữ|Đánh kẻ chạy đi, không ai đánh kẻ chạy …|lại
+Tục ngữ|Thất bại là mẹ …|thành công|của thành công
+Tục ngữ|Có bột mới gột nên …|hồ
+Tục ngữ|Gieo gió gặt …|bão
+Tục ngữ|Trăm nghe không bằng một …|thấy
+Đố vui|Thứ gì có răng mà không nhai, thường dùng để chải tóc?|Lược|Cái lược
+Đố vui|Đồ gì có mặt, có kim, chỉ giờ nhưng chẳng biết khâu?|Đồng hồ|Cái đồng hồ
+Đố vui|Cây gì có kim, có chỉ, thợ may dùng để vá áo bằng tay?|Kim khâu|Cây kim|Kim|Kim may
+Đố vui|Vật gì đi khắp thế giới mà vẫn nằm ở góc phong bì?|Tem|Con tem|Tem thư
+Đố vui|Cái gì càng lau người khác thì bản thân càng ướt?|Khăn|Khăn tắm|Cái khăn
+Đố vui|Cái gì có cổ và hai tay nhưng không có đầu, mặc được?|Áo|Cái áo|Áo sơ mi
+Đố vui|Cái gì có nhiều phím trắng đen, dùng để chơi nhạc?|Đàn piano|Piano|Dương cầm|Đàn dương cầm
+Đố vui|Con gì mang nhà xoắn trên lưng, bò chậm sau mưa?|Ốc sên|Con ốc sên
+Đố vui|Con gì tám chân, giăng tơ bắt mồi?|Nhện|Con nhện
+Đố vui|Đồ gì xòe ra che mưa, gấp lại khi vào nhà?|Ô|Dù|Cái ô|Cái dù
+Đố vui|Quả gì vỏ xanh, ruột đỏ, thường có hạt đen?|Dưa hấu|Quả dưa hấu
+Đố vui|Vật gì cháy càng lâu càng ngắn, thường cắm lên bánh sinh nhật?|Nến|Cây nến|Đèn cầy
+Đố vui|Cái gì luôn ở phía trước mà ta chưa từng sống qua?|Tương lai|Ngày mai
+Đố vui|Cái gì đập thì sống, ngừng đập lâu thì nguy hiểm?|Tim|Trái tim|Quả tim
+Đố vui|Con gì có cánh, gáy ò ó o báo sáng?|Gà trống|Con gà trống
+Đố vui|Bánh gì hình vuông, gói lá dong, thường ăn ngày Tết?|Bánh chưng
+Đố vui|Bánh gì tròn, tượng trưng cho trời trong truyện Lang Liêu?|Bánh giầy|Bánh dày|Bánh giày
+Đố vui|Loại đèn nào có năm cánh, thường rước trong đêm Trung thu?|Đèn ông sao|Đèn sao
+Đố vui|Loại quả nào có nước ngọt bên trong, cơm trắng, vỏ xơ?|Dừa|Quả dừa|Trái dừa
+Đố vui|Vật nào có hai lưỡi, hai vòng để xỏ ngón tay, dùng cắt giấy?|Kéo|Cái kéo
+Đố vui|Con gì không chân, bò bằng bụng, có lưỡi chẻ đôi?|Rắn|Con rắn
+Đố vui|Con gì mắt đỏ, tai dài, thích ăn cà rốt trong truyện tranh?|Thỏ|Con thỏ
+Đố vui|Vật gì có ruột chì, viết xong có thể tẩy?|Bút chì|Cây bút chì
+Đố vui|Vật gì giữ giấy bằng hai quai kim loại và thân thép đen?|Kẹp bướm|Kẹp giấy|Kẹp càng cua
+Đố vui|Cái gì có lưỡi kim loại gắn vào cán để bổ củi?|Rìu|Cái rìu|Búa bổ củi
+Khoa học|Hành tinh nào thường được gọi là hành tinh đỏ?|Sao Hỏa
+Khoa học|Vệ tinh tự nhiên duy nhất của Trái Đất là gì?|Mặt Trăng|Trăng
+Khoa học|Ngôi sao ở trung tâm hệ Mặt Trời tên là gì?|Mặt Trời
+Khoa học|Hành tinh lớn nhất hệ Mặt Trời là gì?|Sao Mộc
+Khoa học|Hành tinh nào có hệ vành đai nổi bật nhất hệ Mặt Trời?|Sao Thổ
+Khoa học|Khí nào chiếm nhiều nhất trong khí quyển Trái Đất?|Nitơ|Nitrogen|N2
+Khoa học|Công thức hóa học của nước là gì?|H2O
+Khoa học|Khí nào cây hấp thụ để quang hợp?|CO2|Cacbon đioxit|Khí cacbonic|Carbon dioxide
+Khoa học|Chất sắc tố nào giúp lá cây có màu xanh?|Diệp lục|Chất diệp lục|Chlorophyll
+Khoa học|Nước chuyển từ thể lỏng sang thể rắn gọi là gì?|Đông đặc|Đông đá|Đóng băng|Sự đông đặc
+Khoa học|Hơi nước biến thành giọt nước gọi là hiện tượng gì?|Ngưng tụ|Sự ngưng tụ
+Khoa học|Cơ quan nào giúp người trao đổi khí khi hô hấp?|Phổi|Lá phổi
+Khoa học|Bộ phận nào của mắt quyết định màu mắt?|Mống mắt|Tròng đen
+Khoa học|Đơn vị đo cường độ dòng điện trong hệ SI là gì?|Ampe|A|Ampere
+Khoa học|Đơn vị đo lực trong hệ SI là gì?|Newton|N|Niutơn
+Khoa học|Nhiệt kế dùng để đo đại lượng nào?|Nhiệt độ
+Khoa học|Dụng cụ nào dùng kim nam châm để xác định hướng?|La bàn
+Khoa học|Hình tam giác có ba cạnh bằng nhau gọi là gì?|Tam giác đều|Hình tam giác đều
+Khoa học|Góc vuông bằng bao nhiêu độ?|90|90 độ
+Khoa học|Một vòng tròn đầy đủ có bao nhiêu độ?|360|360 độ
+Khoa học|Trong hệ thập phân, số nguyên tố nhỏ nhất là số nào?|2|Hai
+Khoa học|Số chẵn duy nhất là số nguyên tố là số nào?|2|Hai
+Khoa học|Màu nào có bước sóng dài nhất trong quang phổ nhìn thấy?|Đỏ|Màu đỏ
+Khoa học|Kim loại nào ở thể lỏng ở 25 độ C, thường có trong nhiệt kế cổ?|Thủy ngân|Hg
+Khoa học|Lực nào kéo vật rơi về phía Trái Đất?|Trọng lực|Lực hấp dẫn|Lực hút Trái Đất
+Văn hóa|Ai là tác giả của bài thơ Lượm?|Tố Hữu
+Văn hóa|Ai là tác giả truyện ngắn Lão Hạc?|Nam Cao
+Văn hóa|Nhà văn nào viết Tắt đèn?|Ngô Tất Tố
+Văn hóa|Nhà văn nào viết Vợ nhặt?|Kim Lân
+Văn hóa|Nhà thơ nào viết bài Sóng?|Xuân Quỳnh
+Văn hóa|Ai sáng tác bài thơ Đồng chí?|Chính Hữu
+Văn hóa|Nhà văn nào viết Đất rừng phương Nam?|Đoàn Giỏi
+Văn hóa|Ai là tác giả của Bình Ngô đại cáo?|Nguyễn Trãi
+Văn hóa|Ai là tác giả của Truyện Lục Vân Tiên?|Nguyễn Đình Chiểu
+Văn hóa|Nhân vật nào trong truyện cổ tích có cây đàn thần và niêu cơm thần?|Thạch Sanh
+Văn hóa|Trong truyện Tấm Cám, Tấm nuôi con cá gì?|Cá bống|Bống
+Văn hóa|Ai cưỡi ngựa sắt đánh giặc Ân trong truyền thuyết Việt Nam?|Thánh Gióng|Gióng|Phù Đổng Thiên Vương
+Văn hóa|Ai là thần núi trong truyền thuyết Sơn Tinh, Thủy Tinh?|Sơn Tinh
+Văn hóa|Tên người con gái vua Hùng trong truyện Sơn Tinh, Thủy Tinh là gì?|Mị Nương
+Văn hóa|Trong truyền thuyết, ai trả gươm báu cho Rùa Vàng?|Lê Lợi|Lê Thái Tổ
+Văn hóa|Nhân vật nào làm bánh chưng và bánh giầy dâng vua Hùng?|Lang Liêu
+Văn hóa|Nhạc sĩ nào sáng tác Tiến quân ca?|Văn Cao
+Văn hóa|Đàn dân tộc Việt Nam nào chỉ có một dây, còn gọi là độc huyền cầm?|Đàn bầu
+Văn hóa|Ngày Tết Trung thu rơi vào rằm tháng mấy âm lịch?|8|Tháng 8|Tám|Tháng tám
+Văn hóa|Tết Đoan Ngọ rơi vào ngày mùng mấy tháng 5 âm lịch?|5|Năm|Mùng 5
+Văn hóa|Trong 12 con giáp Việt Nam, con nào đứng đầu?|Chuột|Tý|Con chuột
+Văn hóa|Con giáp đứng ngay sau Tý là gì?|Sửu|Trâu|Con trâu
+Văn hóa|Con giáp đứng ngay trước Hợi là gì?|Tuất|Chó|Con chó
+Văn hóa|Môn thể thao nào dùng vợt và quả cầu có lông vũ?|Cầu lông
+Văn hóa|Môn cờ nào có quân tướng, sĩ, tượng, xe, pháo, mã, tốt?|Cờ tướng
+Địa lý|Thủ đô của Việt Nam là gì?|Hà Nội
+Địa lý|Thủ đô của Pháp là gì?|Paris
+Địa lý|Thủ đô của Đức là gì?|Berlin
+Địa lý|Thủ đô của Ý là gì?|Roma|Rome
+Địa lý|Thủ đô của Bồ Đào Nha là gì?|Lisbon|Lisboa
+Địa lý|Thủ đô của Tây Ban Nha là gì?|Madrid
+Địa lý|Thủ đô của Canada là gì?|Ottawa
+Địa lý|Thủ đô của Úc là gì?|Canberra
+Địa lý|Thủ đô của Hàn Quốc là gì?|Seoul
+Địa lý|Thủ đô của Trung Quốc là gì?|Bắc Kinh|Beijing
+Địa lý|Thủ đô của Ấn Độ là gì?|New Delhi
+Địa lý|Thủ đô của Lào là gì?|Viêng Chăn|Vientiane
+Địa lý|Thủ đô của Campuchia là gì?|Phnom Penh|Phnôm Pênh
+Địa lý|Thủ đô của Philippines là gì?|Manila
+Địa lý|Thủ đô của Malaysia là gì?|Kuala Lumpur
+Địa lý|Thủ đô của Hy Lạp là gì?|Athens|Athena
+Địa lý|Thủ đô của Ai Cập là gì?|Cairo
+Địa lý|Thủ đô của Nga là gì?|Moskva|Moscow|Matxcova
+Địa lý|Thủ đô của Na Uy là gì?|Oslo
+Địa lý|Thủ đô của Thụy Điển là gì?|Stockholm
+Địa lý|Thủ đô của Phần Lan là gì?|Helsinki
+Địa lý|Thủ đô của Đan Mạch là gì?|Copenhagen
+Địa lý|Thủ đô của Áo là gì?|Vienna|Wien|Viên
+Địa lý|Thủ đô của Ba Lan là gì?|Warsaw|Warszawa
+Địa lý|Thủ đô của Hungary là gì?|Budapest
+Địa lý|Thủ đô của Ireland là gì?|Dublin
+Địa lý|Thủ đô của Argentina là gì?|Buenos Aires
+Địa lý|Thủ đô của Brazil là gì?|Brasilia
+Địa lý|Thủ đô của Peru là gì?|Lima
+Địa lý|Thủ đô của Chile là gì?|Santiago
+Địa lý|Thủ đô của Cuba là gì?|Havana|La Habana
+Địa lý|Thủ đô của New Zealand là gì?|Wellington
+Địa lý|Thủ đô của Thổ Nhĩ Kỳ là gì?|Ankara
+Địa lý|Thủ đô của Bỉ là gì?|Brussels|Bruxelles
+Địa lý|Thủ đô của Iceland là gì?|Reykjavik
+Địa lý|Thủ đô của Nepal là gì?|Kathmandu
+Địa lý|Thủ đô của Mông Cổ là gì?|Ulaanbaatar|Ulan Bator
+Địa lý|Thủ đô của Pakistan là gì?|Islamabad
+Địa lý|Thủ đô của Bangladesh là gì?|Dhaka
+Địa lý|Thủ đô của Kenya là gì?|Nairobi
+Địa lý|Thủ đô của Maroc là gì?|Rabat
+Địa lý|Thủ đô của Mexico là gì?|Mexico City|Thành phố Mexico
+Địa lý|Thủ đô của Colombia là gì?|Bogota
+Địa lý|Thủ đô của Uruguay là gì?|Montevideo
+Địa lý|Thủ đô của Croatia là gì?|Zagreb
+Địa lý|Thủ đô của Bulgaria là gì?|Sofia
+Địa lý|Thủ đô của Romania là gì?|Bucharest
+Địa lý|Thủ đô của Serbia là gì?|Belgrade
+Địa lý|Thủ đô của Séc là gì?|Prague|Praha
+Hóa học|Nguyên tố nào có ký hiệu hóa học là H?|Hiđro|Hydrogen
+Hóa học|Nguyên tố nào có ký hiệu hóa học là C?|Cacbon|Carbon
+Hóa học|Nguyên tố nào có ký hiệu hóa học là O?|Oxi|Oxygen
+Hóa học|Nguyên tố nào có ký hiệu hóa học là N?|Nitơ|Nitrogen
+Hóa học|Nguyên tố nào có ký hiệu hóa học là S?|Lưu huỳnh|Sulfur
+Hóa học|Nguyên tố nào có ký hiệu hóa học là P?|Photpho|Phosphorus
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Fe?|Sắt
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Cu?|Đồng
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Ag?|Bạc
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Au?|Vàng
+Hóa học|Nguyên tố nào có ký hiệu hóa học là K?|Kali
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Na?|Natri
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Ca?|Canxi
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Hg?|Thủy ngân
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Al?|Nhôm
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Zn?|Kẽm
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Pb?|Chì
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Sn?|Thiếc
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Si?|Silic
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Mg?|Magie|Magnesium
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Cl?|Clo|Chlorine
+Hóa học|Nguyên tố nào có ký hiệu hóa học là He?|Heli|Helium
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Li?|Liti|Lithium
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Pt?|Bạch kim|Platin
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Ba?|Bari
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Ni?|Niken
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Br?|Brom
+Hóa học|Nguyên tố nào có ký hiệu hóa học là I?|Iốt
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Ne?|Neon
+Hóa học|Nguyên tố nào có ký hiệu hóa học là Ar?|Argon
+Ô chữ|Xếp chữ thành tên con vật: Ẻ • S • I • H • M • C|Chim sẻ
+Điền chữ|Tìm từ về con vật: C _ H _ O|Cá heo
+Ô chữ|Xếp chữ thành tên con vật: C • I • V • Á • O|Cá voi
+Điền chữ|Tìm từ về con vật: C _ S _ U|Cá sấu
+Ô chữ|Xếp chữ thành tên con vật: C • H • Á • M • N • I • C • H • T • Ụ • C|Chim cánh cụt
+Điền chữ|Tìm từ về con vật: S _ T _|Sư tử
+Ô chữ|Xếp chữ thành tên con vật: O • Á • M • Ố • Đ • B|Báo đốm
+Điền chữ|Tìm từ về con vật: H _ M _|Hà mã
+Ô chữ|Xếp chữ thành tên con vật: G • T • Á • I • C • Ê|Tê giác
+Điền chữ|Tìm từ về con vật: G _ U T _ Ú _|Gấu trúc
+Ô chữ|Xếp chữ thành tên con vật: H • I • C • M • Ô • G • C • N|Chim công
+Điền chữ|Tìm từ về con vật: Đ _ I B _ N _|Đại bàng
+Ô chữ|Xếp chữ thành tên con vật: Ạ • H • U • T • C • C • B • Ộ|Bạch tuộc
+Điền chữ|Tìm từ về con vật: C _ U _ N C _ U _ N|Chuồn chuồn
+Ô chữ|Xếp chữ thành tên con vật: B • R • A • Ọ • Ù|Bọ rùa
+Điền chữ|Tìm từ về con vật: O _ G M _ T|Ong mật
+Ô chữ|Xếp chữ thành tên con vật: U • C • Ẩ • I • H • Ả|Hải cẩu
+Điền chữ|Tìm từ về con vật: C _ M _ P|Cá mập
+Ô chữ|Xếp chữ thành tên con vật: N • Ự • V • Ằ • G • N • A|Ngựa vằn
+Điền chữ|Tìm từ về con vật: C _ I _ É _|Chim én
+Ô chữ|Xếp chữ thành tên con vật: Ú • C • I • H • C • M|Chim cú
+Điền chữ|Tìm từ về con vật: Đ _ M Đ _ M|Đom đóm
+Ô chữ|Xếp chữ thành tên con vật: À • O • O • À • C • C|Cào cào
+Điền chữ|Tìm từ về con vật: Ố _ S _ N|Ốc sên
+Ô chữ|Xếp chữ thành tên con vật: Ô • G • K • H • N • Ỳ • N|Kỳ nhông
+Điền chữ|Tìm từ về con vật: C _ C _ É _|Cá chép
+Ô chữ|Xếp chữ thành tên con vật: C • B • U • Â • Ồ|Bồ câu
+Điền chữ|Tìm từ về con vật: C _ R _|Cá rô
+Ô chữ|Xếp chữ thành tên con vật: M • U • I • H • C • S • Â|Chim sâu
+Điền chữ|Tìm từ về con vật: C _ I _ G _ K _ Ế _|Chim gõ kiến
+Ô chữ|Xếp chữ thành tên đồ vật: Ả • I • H • C • À • N • B|Bàn chải
+Điền chữ|Tìm từ về đồ vật: B _ T M _ C|Bút mực
+Ô chữ|Xếp chữ thành tên đồ vật: T • C • Ẻ • Ớ • K • H • Ư|Thước kẻ
+Điền chữ|Tìm từ về đồ vật: B _ N _ Đ _ N|Bảng đen
+Ô chữ|Xếp chữ thành tên đồ vật: H • Á • P • Ặ • C • C • S|Cặp sách
+Điền chữ|Tìm từ về đồ vật: Đ _ N P _ N|Đèn pin
+Ô chữ|Xếp chữ thành tên đồ vật: B • A • Y • Y • Á • M|Máy bay
+Điền chữ|Tìm từ về đồ vật: Đ _ Ệ _ T _ O _ I|Điện thoại
+Ô chữ|Xếp chữ thành tên đồ vật: N • Y • M • H • T • Á • Í|Máy tính
+Điền chữ|Tìm từ về đồ vật: B _ N P _ Í _|Bàn phím
+Ô chữ|Xếp chữ thành tên đồ vật: P • X • Đ • E • Ạ|Xe đạp
+Điền chữ|Tìm từ về đồ vật: X _ M _ Y|Xe máy
+Ô chữ|Xếp chữ thành tên đồ vật: E • B • X • U • Ý • T|Xe buýt
+Điền chữ|Tìm từ về đồ vật: T _ U H _ A|Tàu hỏa
+Ô chữ|Xếp chữ thành tên đồ vật: Ề • B • Ồ • U • T • H • M • N • Y • U|Thuyền buồm
+Điền chữ|Tìm từ về đồ vật: M _ Y Ả _ H|Máy ảnh
+Ô chữ|Xếp chữ thành tên đồ vật: K • N • À • Q • H • N • U • G • Ă|Khăn quàng
+Điền chữ|Tìm từ về đồ vật: K _ N _ M _ T|Kính mắt
+Ô chữ|Xếp chữ thành tên đồ vật: É • I • Ô • Đ • D • P|Đôi dép
+Điền chữ|Tìm từ về đồ vật: M _ B _ O H _ Ể _|Mũ bảo hiểm
+Ô chữ|Xếp chữ thành tên đồ vật: À • O • Á • D • I|Áo dài
+Điền chữ|Tìm từ về đồ vật: Á _ M _ A|Áo mưa
+Ô chữ|Xếp chữ thành tên đồ vật: C • B • Ớ • N • Ì • Ư • H • N|Bình nước
+Điền chữ|Tìm từ về đồ vật: Q _ Ạ _ Đ _ Ệ _|Quạt điện
+Ô chữ|Xếp chữ thành tên đồ vật: N • Ạ • T • Ủ • L • H|Tủ lạnh
+Điền chữ|Tìm từ về đồ vật: M _ Y G _ Ặ _|Máy giặt
+Ô chữ|Xếp chữ thành tên đồ vật: N • M • I • Ồ • C • Ơ|Nồi cơm
+Điền chữ|Tìm từ về đồ vật: C _ Ả _ R _ N|Chảo rán
+Ô chữ|Xếp chữ thành tên đồ vật: C • O • Á • I • K • É|Cái kéo
+Điền chữ|Tìm từ về đồ vật: C _ I B _ A|Cái búa
+Ô chữ|Xếp chữ thành tên món ăn: M • N • B • Á • H • Ì|Bánh mì
+Điền chữ|Tìm từ về món ăn: P _ Ở B _|Phở bò
+Ô chữ|Xếp chữ thành tên món ăn: N • Ả • Ú • H • B • C|Bún chả
+Điền chữ|Tìm từ về món ăn: B _ N B _|Bún bò
+Ô chữ|Xếp chữ thành tên món ăn: Ơ • T • Ấ • M • M • C|Cơm tấm
+Điền chữ|Tìm từ về món ăn: B _ N _ C _ Ố _|Bánh cuốn
+Ô chữ|Xếp chữ thành tên món ăn: B • Á • È • O • H • X • N|Bánh xèo
+Điền chữ|Tìm từ về món ăn: B _ N _ B _ O|Bánh bèo
+Ô chữ|Xếp chữ thành tên món ăn: H • B • T • I • N • R • Á • Ô|Bánh trôi
+Điền chữ|Tìm từ về món ăn: B _ N _ C _ Ư _ G|Bánh chưng
+Ô chữ|Xếp chữ thành tên món ăn: Ả • C • I • H • Ò • G|Chả giò
+Điền chữ|Tìm từ về món ăn: N _ M R _ N|Nem rán
+Ô chữ|Xếp chữ thành tên món ăn: N • U • Ố • I • G • C • Ỏ|Gỏi cuốn
+Điền chữ|Tìm từ về món ăn: X _ I G _ C|Xôi gấc
+Ô chữ|Xếp chữ thành tên món ăn: S • È • E • N • H • C|Chè sen
+Điền chữ|Tìm từ về món ăn: B _ N _ T _ U _ G T _ U|Bánh trung thu
+Ô chữ|Xếp chữ thành tên món ăn: A • N • Á • O • B • B • H|Bánh bao
+Điền chữ|Tìm từ về món ăn: B _ N _ F _ A _|Bánh flan
+Ô chữ|Xếp chữ thành tên món ăn: Ả • Q • Ì • M • N • U • G|Mì quảng
+Điền chữ|Tìm từ về món ăn: C _ O L _ U|Cao lầu
+Ô chữ|Xếp chữ thành tên trái cây: L • O • A • H • N • T • N • G • H|Thanh long
+Điền chữ|Tìm từ về trái cây: C _ Ô _ C _ Ô _|Chôm chôm
+Ô chữ|Xếp chữ thành tên trái cây: M • G • C • N • Ụ • T • Ă|Măng cụt
+Điền chữ|Tìm từ về trái cây: S _ U R _ Ê _ G|Sầu riêng
+Ô chữ|Xếp chữ thành tên trái cây: U • G • Ầ • N • C • M • Ã|Mãng cầu
+Điền chữ|Tìm từ về trái cây: D _ A L _ Ớ _|Dưa lưới
+Ô chữ|Xếp chữ thành tên trái cây: Ư • Ấ • H • A • U • D|Dưa hấu
+Điền chữ|Tìm từ về trái cây: Đ _ Đ _|Đu đủ
+Ô chữ|Xếp chữ thành tên trái cây: Ữ • Ú • A • V • S|Vú sữa
+Điền chữ|Tìm từ về trái cây: C _ A _ H D _ Y|Chanh dây
+Ô chữ|Xếp chữ thành tên trái cây: Ồ • X • I • G • H • N • Ê • M|Hồng xiêm
+Điền chữ|Tìm từ về trái cây: V _ Ệ _ Q _ Ấ _|Việt quất
+Ô chữ|Xếp chữ thành tên trái cây: Y • T • Â • U • D • Â|Dâu tây
+Điền chữ|Tìm từ về trái cây: B _ Ở _ D _ X _ N _|Bưởi da xanh
+Ô chữ|Xếp chữ thành tên trái cây: S • H • À • M • C • N • A|Cam sành
+Điền chữ|Tìm từ về trái cây: C _ U _ I T _ Ê _|Chuối tiêu
+Ô chữ|Xếp chữ thành tên trái cây: L • Ồ • N • H • G • Ã • N • N|Nhãn lồng
+Điền chữ|Tìm từ về trái cây: Q _ Ả Đ _ O|Quả đào
+Ô chữ|Xếp chữ thành tên trái cây: Ả • Ổ • U • I • Q|Quả ổi
+Điền chữ|Tìm từ về trái cây: Q _ Ả L _|Quả lê
+Ô chữ|Xếp chữ thành tên môn thể thao: Đ • G • B • Ó • N • Á|Bóng đá
+Điền chữ|Tìm từ về môn thể thao: B _ N _ B _ N|Bóng bàn
+Ô chữ|Xếp chữ thành tên môn thể thao: Ó • G • R • B • N • Ổ|Bóng rổ
+Điền chữ|Tìm từ về môn thể thao: B _ N _ C _ U _ Ề _|Bóng chuyền
+Ô chữ|Xếp chữ thành tên môn thể thao: Ầ • Ô • N • G • C • L • U|Cầu lông
+Điền chữ|Tìm từ về môn thể thao: Q _ Ầ _ V _ T|Quần vợt
+Ô chữ|Xếp chữ thành tên môn thể thao: L • B • I • Ơ • Ộ • I|Bơi lội
+Điền chữ|Tìm từ về môn thể thao: Đ _ U K _ Ế _|Đấu kiếm
+Ô chữ|Xếp chữ thành tên môn thể thao: N • Y • C • O • H • A • Ả|Nhảy cao
+Điền chữ|Tìm từ về môn thể thao: N _ Ả _ X _|Nhảy xa
+Ô chữ|Xếp chữ thành tên môn thể thao: Ạ • Ử • T • C|Cử tạ
+Điền chữ|Tìm từ về môn thể thao: Đ _ A X _ Đ _ P|Đua xe đạp
+Ô chữ|Xếp chữ thành tên môn thể thao: N • U • Đ • H • U • Ề • Y • A • T|Đua thuyền
+Điền chữ|Tìm từ về môn thể thao: B _ N C _ N _|Bắn cung
+Ô chữ|Xếp chữ thành tên môn thể thao: C • U • A • Ờ • V|Cờ vua
+Điền chữ|Tìm từ về môn thể thao: C _ T _ Ớ _ G|Cờ tướng
+Ô chữ|Xếp chữ thành tên môn thể thao: N • O • I • E • Ú • L|Leo núi
+Điền chữ|Tìm từ về môn thể thao: T _ Ư _ T B _ N _|Trượt băng
+Ô chữ|Xếp chữ thành tên môn thể thao: C • Ạ • C • Ế • Y • S • H • Ứ • T • I • P|Chạy tiếp sức
+Điền chữ|Tìm từ về môn thể thao: T _ Ể D _ C D _ N _ C _|Thể dục dụng cụ
+Ô chữ|Xếp chữ thành tên thiên nhiên: Ồ • C • V • Ầ • N • G • U|Cầu vồng
+Điền chữ|Tìm từ về thiên nhiên: M _ T T _ Ờ _|Mặt trời
+Ô chữ|Xếp chữ thành tên thiên nhiên: M • Ặ • N • R • T • Ă • T • G|Mặt trăng
+Điền chữ|Tìm từ về thiên nhiên: N _ Ô _ S _ O|Ngôi sao
+Ô chữ|Xếp chữ thành tên thiên nhiên: Ê • N • I • À • T • H • H|Thiên hà
+Điền chữ|Tìm từ về thiên nhiên: S _ O B _ N _|Sao băng
+Ô chữ|Xếp chữ thành tên thiên nhiên: Ú • N • I • L • Ử • A|Núi lửa
+Điền chữ|Tìm từ về thiên nhiên: Đ _ I D _ Ơ _ G|Đại dương
+Ô chữ|Xếp chữ thành tên thiên nhiên: Ớ • T • C • N • Á • C • Ư • H|Thác nước
+Điền chữ|Tìm từ về thiên nhiên: D _ N _ S _ N _|Dòng sông
+Ô chữ|Xếp chữ thành tên thiên nhiên: N • Ế • Y • T • B • G • Ă • T • U|Băng tuyết
+Điền chữ|Tìm từ về thiên nhiên: S _ M S _ T|Sấm sét
+Ô chữ|Xếp chữ thành tên thiên nhiên: À • A • M • O • R • Ư|Mưa rào
+Điền chữ|Tìm từ về thiên nhiên: B _ U T _ Ờ _|Bầu trời
+Ô chữ|Xếp chữ thành tên thiên nhiên: R • Â • Y • Ừ • C • G • N|Rừng cây
+Điền chữ|Tìm từ về thiên nhiên: S _ M _ C|Sa mạc
+Ô chữ|Xếp chữ thành tên thiên nhiên: I • Đ • Ồ • N • Ú • I|Đồi núi
+Điền chữ|Tìm từ về thiên nhiên: B _ I B _ Ể _|Bãi biển
+Ô chữ|Xếp chữ thành tên thiên nhiên: H • N • Ô • H • G • O • N • À|Hoàng hôn
+Điền chữ|Tìm từ về thiên nhiên: B _ N _ M _ N _|Bình minh
+Tiếng Anh|Từ “Monday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Thứ hai|Thứ 2
+Tiếng Anh|Từ “Tuesday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Thứ ba|Thứ 3
+Tiếng Anh|Từ “Wednesday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Thứ tư|Thứ 4
+Tiếng Anh|Từ “Thursday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Thứ năm|Thứ 5
+Tiếng Anh|Từ “Friday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Thứ sáu|Thứ 6
+Tiếng Anh|Từ “Saturday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Thứ bảy|Thứ 7
+Tiếng Anh|Từ “Sunday” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Chủ nhật
+Tiếng Anh|Từ “January” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng một|Tháng 1
+Tiếng Anh|Từ “February” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng hai|Tháng 2
+Tiếng Anh|Từ “March” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng ba|Tháng 3
+Tiếng Anh|Từ “April” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng tư|Tháng 4
+Tiếng Anh|Từ “May” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng năm|Tháng 5
+Tiếng Anh|Từ “June” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng sáu|Tháng 6
+Tiếng Anh|Từ “July” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng bảy|Tháng 7
+Tiếng Anh|Từ “August” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng tám|Tháng 8
+Tiếng Anh|Từ “September” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng chín|Tháng 9
+Tiếng Anh|Từ “October” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng mười|Tháng 10
+Tiếng Anh|Từ “November” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng mười một|Tháng 11
+Tiếng Anh|Từ “December” trong tiếng Anh có nghĩa gì trong tiếng Việt?|Tháng mười hai|Tháng 12
+Tiếng Anh|Từ “rainbow” trong tiếng Anh có nghĩa gì trong tiếng Việt?|cầu vồng
+Tiếng Anh|Từ “sunflower” trong tiếng Anh có nghĩa gì trong tiếng Việt?|hoa hướng dương
+Tiếng Anh|Từ “butterfly” trong tiếng Anh có nghĩa gì trong tiếng Việt?|bướm|con bướm
+Tiếng Anh|Từ “elephant” trong tiếng Anh có nghĩa gì trong tiếng Việt?|voi|con voi
+Tiếng Anh|Từ “penguin” trong tiếng Anh có nghĩa gì trong tiếng Việt?|chim cánh cụt
+Tiếng Anh|Từ “dolphin” trong tiếng Anh có nghĩa gì trong tiếng Việt?|cá heo
+Tiếng Anh|Từ “watermelon” trong tiếng Anh có nghĩa gì trong tiếng Việt?|dưa hấu
+Tiếng Anh|Từ “pineapple” trong tiếng Anh có nghĩa gì trong tiếng Việt?|dứa|thơm|khóm
+Tiếng Anh|Từ “strawberry” trong tiếng Anh có nghĩa gì trong tiếng Việt?|dâu tây
+Tiếng Anh|Từ “dragon fruit” trong tiếng Anh có nghĩa gì trong tiếng Việt?|thanh long
+Tiếng Anh|Từ “library” trong tiếng Anh có nghĩa gì trong tiếng Việt?|thư viện
+Tiếng Anh|Từ “hospital” trong tiếng Anh có nghĩa gì trong tiếng Việt?|bệnh viện
+Tiếng Anh|Từ “airport” trong tiếng Anh có nghĩa gì trong tiếng Việt?|sân bay
+Tiếng Anh|Từ “school” trong tiếng Anh có nghĩa gì trong tiếng Việt?|trường học|trường
+Tiếng Anh|Từ “teacher” trong tiếng Anh có nghĩa gì trong tiếng Việt?|giáo viên|thầy giáo|cô giáo
+Tiếng Anh|Từ “doctor” trong tiếng Anh có nghĩa gì trong tiếng Việt?|bác sĩ
+Tiếng Anh|Từ “farmer” trong tiếng Anh có nghĩa gì trong tiếng Việt?|nông dân
+Tiếng Anh|Từ “firefighter” trong tiếng Anh có nghĩa gì trong tiếng Việt?|lính cứu hỏa|lính chữa cháy
+Tiếng Anh|Từ “singer” trong tiếng Anh có nghĩa gì trong tiếng Việt?|ca sĩ
+Tiếng Anh|Từ “engineer” trong tiếng Anh có nghĩa gì trong tiếng Việt?|kỹ sư
+Tiếng Anh|Từ “dentist” trong tiếng Anh có nghĩa gì trong tiếng Việt?|nha sĩ
+Tiếng Anh|Từ “umbrella” trong tiếng Anh có nghĩa gì trong tiếng Việt?|ô|dù|cái ô|cái dù
+Tiếng Anh|Từ “breakfast” trong tiếng Anh có nghĩa gì trong tiếng Việt?|bữa sáng|bữa ăn sáng
+Tiếng Anh|Từ “midnight” trong tiếng Anh có nghĩa gì trong tiếng Việt?|nửa đêm|0 giờ
+Tiếng Anh|Từ “sunrise” trong tiếng Anh có nghĩa gì trong tiếng Việt?|bình minh|mặt trời mọc
+Tiếng Anh|Từ “sunset” trong tiếng Anh có nghĩa gì trong tiếng Việt?|hoàng hôn|mặt trời lặn
+Tiếng Anh|Từ “mountain” trong tiếng Anh có nghĩa gì trong tiếng Việt?|núi|ngọn núi
+Tiếng Anh|Từ “island” trong tiếng Anh có nghĩa gì trong tiếng Việt?|đảo|hòn đảo
+Tiếng Anh|Từ “river” trong tiếng Anh có nghĩa gì trong tiếng Việt?|sông|dòng sông
+Tiếng Anh|Từ “ocean” trong tiếng Anh có nghĩa gì trong tiếng Việt?|đại dương
+Tiếng Anh|Từ “forest” trong tiếng Anh có nghĩa gì trong tiếng Việt?|rừng|khu rừng
+Tính nhanh|9 × 2 + 5 = ?|23
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 2, 4, 6, 8, …|10
+Hình học|Hình chữ nhật dài 15 cm, rộng 2 cm. Diện tích là bao nhiêu cm²?|30|30 cm²|30 cm2
+Tính nhẩm|Mua 3 quyển vở, mỗi quyển 9 nghìn đồng. Hết bao nhiêu nghìn đồng?|27|27 nghìn|27000
+Đổi đơn vị|1 giờ 22 phút bằng bao nhiêu phút?|82|82 phút
+Tính nhanh|5% của 40 bằng bao nhiêu?|2
+Hình học|Chu vi hình vuông có cạnh 6 cm là bao nhiêu cm?|24|24 cm
+Suy luận|Có 3 con gà và 2 con bò. Cả đàn có bao nhiêu chân?|14|14 chân
+Đổi đơn vị|1 km và 135 m bằng bao nhiêu mét?|1135|1135 m
+Tính nhẩm|Chia đều 8 viên kẹo cho 4 bạn. Mỗi bạn nhận mấy viên?|2|2 viên
+Tính nhanh|8 × 8 + 6 = ?|70
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 3, 11, 19, 27, …|35
+Hình học|Hình chữ nhật dài 16 cm, rộng 8 cm. Diện tích là bao nhiêu cm²?|128|128 cm²|128 cm2
+Tính nhẩm|Mua 4 quyển vở, mỗi quyển 7 nghìn đồng. Hết bao nhiêu nghìn đồng?|28|28 nghìn|28000
+Đổi đơn vị|2 giờ 20 phút bằng bao nhiêu phút?|140|140 phút
+Tính nhanh|10% của 160 bằng bao nhiêu?|16
+Hình học|Chu vi hình vuông có cạnh 7 cm là bao nhiêu cm?|28|28 cm
+Suy luận|Có 4 con gà và 8 con bò. Cả đàn có bao nhiêu chân?|40|40 chân
+Đổi đơn vị|2 km và 105 m bằng bao nhiêu mét?|2105|2105 m
+Tính nhẩm|Chia đều 40 viên kẹo cho 5 bạn. Mỗi bạn nhận mấy viên?|8|8 viên
+Tính nhanh|8 × 9 + 7 = ?|79
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 4, 13, 22, 31, …|40
+Hình học|Hình chữ nhật dài 17 cm, rộng 9 cm. Diện tích là bao nhiêu cm²?|153|153 cm²|153 cm2
+Tính nhẩm|Mua 5 quyển vở, mỗi quyển 6 nghìn đồng. Hết bao nhiêu nghìn đồng?|30|30 nghìn|30000
+Đổi đơn vị|3 giờ 19 phút bằng bao nhiêu phút?|199|199 phút
+Tính nhanh|15% của 180 bằng bao nhiêu?|27
+Hình học|Chu vi hình vuông có cạnh 8 cm là bao nhiêu cm?|32|32 cm
+Suy luận|Có 5 con gà và 9 con bò. Cả đàn có bao nhiêu chân?|46|46 chân
+Đổi đơn vị|3 km và 90 m bằng bao nhiêu mét?|3090|3090 m
+Tính nhẩm|Chia đều 54 viên kẹo cho 6 bạn. Mỗi bạn nhận mấy viên?|9|9 viên
+Tính nhanh|11 × 5 + 8 = ?|63
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 5, 10, 15, 20, …|25
+Hình học|Hình chữ nhật dài 18 cm, rộng 5 cm. Diện tích là bao nhiêu cm²?|90|90 cm²|90 cm2
+Tính nhẩm|Mua 6 quyển vở, mỗi quyển 8 nghìn đồng. Hết bao nhiêu nghìn đồng?|48|48 nghìn|48000
+Đổi đơn vị|4 giờ 21 phút bằng bao nhiêu phút?|261|261 phút
+Tính nhanh|20% của 100 bằng bao nhiêu?|20
+Hình học|Chu vi hình vuông có cạnh 9 cm là bao nhiêu cm?|36|36 cm
+Suy luận|Có 6 con gà và 5 con bò. Cả đàn có bao nhiêu chân?|32|32 chân
+Đổi đơn vị|4 km và 120 m bằng bao nhiêu mét?|4120|4120 m
+Tính nhẩm|Chia đều 35 viên kẹo cho 7 bạn. Mỗi bạn nhận mấy viên?|5|5 viên
+Tính nhanh|13 × 3 + 9 = ?|48
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 6, 9, 12, 15, …|18
+Hình học|Hình chữ nhật dài 19 cm, rộng 3 cm. Diện tích là bao nhiêu cm²?|57|57 cm²|57 cm2
+Tính nhẩm|Mua 7 quyển vở, mỗi quyển 9 nghìn đồng. Hết bao nhiêu nghìn đồng?|63|63 nghìn|63000
+Đổi đơn vị|5 giờ 22 phút bằng bao nhiêu phút?|322|322 phút
+Tính nhanh|25% của 60 bằng bao nhiêu?|15
+Hình học|Chu vi hình vuông có cạnh 10 cm là bao nhiêu cm?|40|40 cm
+Suy luận|Có 7 con gà và 3 con bò. Cả đàn có bao nhiêu chân?|26|26 chân
+Đổi đơn vị|5 km và 135 m bằng bao nhiêu mét?|5135|5135 m
+Tính nhẩm|Chia đều 24 viên kẹo cho 8 bạn. Mỗi bạn nhận mấy viên?|3|3 viên
+Tính nhanh|16 × 8 + 10 = ?|138
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 7, 15, 23, 31, …|39
+Hình học|Hình chữ nhật dài 20 cm, rộng 8 cm. Diện tích là bao nhiêu cm²?|160|160 cm²|160 cm2
+Tính nhẩm|Mua 8 quyển vở, mỗi quyển 11 nghìn đồng. Hết bao nhiêu nghìn đồng?|88|88 nghìn|88000
+Đổi đơn vị|6 giờ 24 phút bằng bao nhiêu phút?|384|384 phút
+Tính nhanh|30% của 160 bằng bao nhiêu?|48
+Hình học|Chu vi hình vuông có cạnh 11 cm là bao nhiêu cm?|44|44 cm
+Suy luận|Có 8 con gà và 8 con bò. Cả đàn có bao nhiêu chân?|48|48 chân
+Đổi đơn vị|6 km và 165 m bằng bao nhiêu mét?|6165|6165 m
+Tính nhẩm|Chia đều 72 viên kẹo cho 9 bạn. Mỗi bạn nhận mấy viên?|8|8 viên
+Tính nhanh|14 × 6 + 11 = ?|95
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 8, 14, 20, 26, …|32
+Hình học|Hình chữ nhật dài 21 cm, rộng 6 cm. Diện tích là bao nhiêu cm²?|126|126 cm²|126 cm2
+Tính nhẩm|Mua 9 quyển vở, mỗi quyển 8 nghìn đồng. Hết bao nhiêu nghìn đồng?|72|72 nghìn|72000
+Đổi đơn vị|7 giờ 21 phút bằng bao nhiêu phút?|441|441 phút
+Tính nhanh|35% của 120 bằng bao nhiêu?|42
+Hình học|Chu vi hình vuông có cạnh 12 cm là bao nhiêu cm?|48|48 cm
+Suy luận|Có 9 con gà và 6 con bò. Cả đàn có bao nhiêu chân?|42|42 chân
+Đổi đơn vị|7 km và 120 m bằng bao nhiêu mét?|7120|7120 m
+Tính nhẩm|Chia đều 60 viên kẹo cho 10 bạn. Mỗi bạn nhận mấy viên?|6|6 viên
+Tính nhanh|13 × 2 + 12 = ?|38
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 9, 11, 13, 15, …|17
+Hình học|Hình chữ nhật dài 22 cm, rộng 2 cm. Diện tích là bao nhiêu cm²?|44|44 cm²|44 cm2
+Tính nhẩm|Mua 10 quyển vở, mỗi quyển 6 nghìn đồng. Hết bao nhiêu nghìn đồng?|60|60 nghìn|60000
+Đổi đơn vị|8 giờ 19 phút bằng bao nhiêu phút?|499|499 phút
+Tính nhanh|40% của 40 bằng bao nhiêu?|16
+Hình học|Chu vi hình vuông có cạnh 13 cm là bao nhiêu cm?|52|52 cm
+Suy luận|Có 10 con gà và 2 con bò. Cả đàn có bao nhiêu chân?|28|28 chân
+Đổi đơn vị|8 km và 90 m bằng bao nhiêu mét?|8090|8090 m
+Tính nhẩm|Chia đều 22 viên kẹo cho 11 bạn. Mỗi bạn nhận mấy viên?|2|2 viên
+Tính nhanh|12 × 7 + 13 = ?|97
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 10, 17, 24, 31, …|38
+Hình học|Hình chữ nhật dài 23 cm, rộng 7 cm. Diện tích là bao nhiêu cm²?|161|161 cm²|161 cm2
+Tính nhẩm|Mua 11 quyển vở, mỗi quyển 4 nghìn đồng. Hết bao nhiêu nghìn đồng?|44|44 nghìn|44000
+Đổi đơn vị|9 giờ 17 phút bằng bao nhiêu phút?|557|557 phút
+Tính nhanh|45% của 140 bằng bao nhiêu?|63
+Hình học|Chu vi hình vuông có cạnh 14 cm là bao nhiêu cm?|56|56 cm
+Suy luận|Có 11 con gà và 7 con bò. Cả đàn có bao nhiêu chân?|50|50 chân
+Đổi đơn vị|9 km và 60 m bằng bao nhiêu mét?|9060|9060 m
+Tính nhẩm|Chia đều 84 viên kẹo cho 12 bạn. Mỗi bạn nhận mấy viên?|7|7 viên
+Tính nhanh|12 × 5 + 14 = ?|74
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 11, 16, 21, 26, …|31
+Hình học|Hình chữ nhật dài 24 cm, rộng 5 cm. Diện tích là bao nhiêu cm²?|120|120 cm²|120 cm2
+Tính nhẩm|Mua 12 quyển vở, mỗi quyển 3 nghìn đồng. Hết bao nhiêu nghìn đồng?|36|36 nghìn|36000
+Đổi đơn vị|10 giờ 16 phút bằng bao nhiêu phút?|616|616 phút
+Tính nhanh|50% của 100 bằng bao nhiêu?|50
+Hình học|Chu vi hình vuông có cạnh 15 cm là bao nhiêu cm?|60|60 cm
+Suy luận|Có 12 con gà và 5 con bò. Cả đàn có bao nhiêu chân?|44|44 chân
+Đổi đơn vị|10 km và 45 m bằng bao nhiêu mét?|10045|10045 m
+Tính nhẩm|Chia đều 65 viên kẹo cho 13 bạn. Mỗi bạn nhận mấy viên?|5|5 viên
+Tính nhanh|15 × 7 + 15 = ?|120
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 12, 19, 26, 33, …|40
+Hình học|Hình chữ nhật dài 25 cm, rộng 7 cm. Diện tích là bao nhiêu cm²?|175|175 cm²|175 cm2
+Tính nhẩm|Mua 13 quyển vở, mỗi quyển 5 nghìn đồng. Hết bao nhiêu nghìn đồng?|65|65 nghìn|65000
+Đổi đơn vị|11 giờ 18 phút bằng bao nhiêu phút?|678|678 phút
+Tính nhanh|55% của 140 bằng bao nhiêu?|77
+Hình học|Chu vi hình vuông có cạnh 16 cm là bao nhiêu cm?|64|64 cm
+Suy luận|Có 13 con gà và 7 con bò. Cả đàn có bao nhiêu chân?|54|54 chân
+Đổi đơn vị|11 km và 75 m bằng bao nhiêu mét?|11075|11075 m
+Tính nhẩm|Chia đều 98 viên kẹo cho 14 bạn. Mỗi bạn nhận mấy viên?|7|7 viên
+Tính nhanh|22 × 6 + 16 = ?|148
+Suy luận|Tìm số tiếp theo nếu mỗi bước cộng cùng một số: 13, 19, 25, 31, …|37
+Hình học|Hình chữ nhật dài 26 cm, rộng 6 cm. Diện tích là bao nhiêu cm²?|156|156 cm²|156 cm2
+Tính nhẩm|Mua 14 quyển vở, mỗi quyển 11 nghìn đồng. Hết bao nhiêu nghìn đồng?|154|154 nghìn|154000
+Đổi đơn vị|12 giờ 24 phút bằng bao nhiêu phút?|744|744 phút
+Tính nhanh|60% của 120 bằng bao nhiêu?|72
+Hình học|Chu vi hình vuông có cạnh 17 cm là bao nhiêu cm?|68|68 cm
+Suy luận|Có 14 con gà và 6 con bò. Cả đàn có bao nhiêu chân?|52|52 chân
+Đổi đơn vị|12 km và 165 m bằng bao nhiêu mét?|12165|12165 m
+Tính nhẩm|Chia đều 90 viên kẹo cho 15 bạn. Mỗi bạn nhận mấy viên?|6|6 viên

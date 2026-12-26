@@ -1,0 +1,534 @@
+Tục ngữ|Điền 4 tiếng đầu: “… có ngày nên kim”.|Có công mài sắt
+Tục ngữ|Điền 4 tiếng đầu: “… gần đèn thì sáng”.|Gần mực thì đen
+Tục ngữ|Điền 3 tiếng đầu: “… kẻ trồng cây”.|Ăn quả nhớ
+Tục ngữ|Điền 6 tiếng đầu: “… ba cây chụm lại nên hòn núi cao”.|Một cây làm chẳng nên non
+Tục ngữ|Điền 4 tiếng đầu: “… học một sàng khôn”.|Đi một ngày đàng
+Tục ngữ|Điền 3 tiếng đầu: “… tốt nước sơn”.|Tốt gỗ hơn
+Tục ngữ|Điền 3 tiếng đầu: “… rách cho thơm”.|Đói cho sạch
+Tục ngữ|Điền 4 tiếng đầu: “… cả tàu bỏ cỏ”.|Một con ngựa đau
+Tục ngữ|Điền 3 tiếng đầu: “… thể thương thân”.|Thương người như
+Tục ngữ|Điền 4 tiếng đầu: “… mà ngã tay chèo”.|Chớ thấy sóng cả
+Tục ngữ|Điền 3 tiếng đầu: “… mới có ăn”.|Có làm thì
+Tục ngữ|Điền 4 tiếng đầu: “… bằng một gói khi no”.|Một miếng khi đói
+Tục ngữ|Điền 6 tiếng đầu: “… lựa lời mà nói cho vừa lòng nhau”.|Lời nói chẳng mất tiền mua
+Tục ngữ|Điền 3 tiếng đầu: “… chín điều lành”.|Một điều nhịn
+Tục ngữ|Điền 3 tiếng đầu: “… mày làm nên”.|Không thầy đố
+Tục ngữ|Điền 2 tiếng đầu: “… học nói học gói, học mở”.|Học ăn
+Tục ngữ|Điền 3 tiếng đầu: “… bằng mười mặt của”.|Một mặt người
+Tục ngữ|Điền 3 tiếng đầu: “… cũng đầy tổ”.|Kiến tha lâu
+Tục ngữ|Điền 6 tiếng đầu: “… tuy rằng khác giống nhưng chung một giàn”.|Bầu ơi thương lấy bí cùng
+Tục ngữ|Điền 3 tiếng đầu: “… thể tay chân”.|Anh em như
+Tục ngữ|Điền 3 tiếng đầu: “… gian nan thử sức”.|Lửa thử vàng
+Tục ngữ|Điền 4 tiếng đầu: “… mười thang thuốc bổ”.|Một nụ cười bằng
+Tục ngữ|Điền 3 tiếng đầu: “… ngồi trông hướng”.|Ăn trông nồi
+Tục ngữ|Điền 4 tiếng đầu: “… lúa tốt vì phân”.|Người đẹp vì lụa
+Tục ngữ|Điền 4 tiếng đầu: “… chia rẽ thì chết”.|Đoàn kết thì sống
+Tục ngữ|Điền 3 tiếng đầu: “… sợ chết đứng”.|Cây ngay không
+Tục ngữ|Điền 4 tiếng đầu: “… không ai đánh kẻ chạy lại”.|Đánh kẻ chạy đi
+Tục ngữ|Điền 3 tiếng đầu: “… mẹ thành công”.|Thất bại là
+Tục ngữ|Điền 3 tiếng đầu: “… gột nên hồ”.|Có bột mới
+Tục ngữ|Điền 3 tiếng đầu: “… bằng một thấy”.|Trăm nghe không
+Văn học|Ai là tác giả của bài thơ Lượm?|Tố Hữu
+Văn học|Nhà văn nào viết Tắt đèn?|Ngô Tất Tố
+Văn học|Nhà văn nào viết Vợ nhặt?|Kim Lân
+Văn học|Nhà thơ nào viết bài Sóng?|Xuân Quỳnh
+Văn học|Ai sáng tác bài thơ Đồng chí?|Chính Hữu
+Văn học|Nhà văn nào viết Đất rừng phương Nam?|Đoàn Giỏi
+Văn học|Ai là tác giả của Bình Ngô đại cáo?|Nguyễn Trãi
+Văn học|Ai là tác giả của Truyện Lục Vân Tiên?|Nguyễn Đình Chiểu
+Văn học|Tên người con gái vua Hùng trong truyện Sơn Tinh, Thủy Tinh là gì?|Mị Nương
+Văn học|Nhân vật nào làm bánh chưng và bánh giầy dâng vua Hùng?|Lang Liêu
+Địa lý|Thủ đô của Canada là gì?|Ottawa
+Địa lý|Thủ đô của Úc là gì?|Canberra
+Địa lý|Thủ đô của Na Uy là gì?|Oslo
+Địa lý|Thủ đô của Thụy Điển là gì?|Stockholm
+Địa lý|Thủ đô của Phần Lan là gì?|Helsinki
+Địa lý|Thủ đô của Đan Mạch là gì?|Copenhagen
+Địa lý|Thủ đô của Áo là gì?|Vienna|Wien|Viên
+Địa lý|Thủ đô của Ba Lan là gì?|Warsaw|Warszawa
+Địa lý|Thủ đô của Hungary là gì?|Budapest
+Địa lý|Thủ đô của Ireland là gì?|Dublin
+Địa lý|Thủ đô của Argentina là gì?|Buenos Aires
+Địa lý|Thủ đô của Brazil là gì?|Brasilia
+Địa lý|Thủ đô của Peru là gì?|Lima
+Địa lý|Thủ đô của Chile là gì?|Santiago
+Địa lý|Thủ đô của Cuba là gì?|Havana|La Habana
+Địa lý|Thủ đô của New Zealand là gì?|Wellington
+Địa lý|Thủ đô của Thổ Nhĩ Kỳ là gì?|Ankara
+Địa lý|Thủ đô của Bỉ là gì?|Brussels|Bruxelles
+Địa lý|Thủ đô của Iceland là gì?|Reykjavik
+Địa lý|Thủ đô của Nepal là gì?|Kathmandu
+Địa lý|Thủ đô của Mông Cổ là gì?|Ulaanbaatar|Ulan Bator
+Địa lý|Thủ đô của Pakistan là gì?|Islamabad
+Địa lý|Thủ đô của Bangladesh là gì?|Dhaka
+Địa lý|Thủ đô của Kenya là gì?|Nairobi
+Địa lý|Thủ đô của Maroc là gì?|Rabat
+Địa lý|Thủ đô của Colombia là gì?|Bogota
+Địa lý|Thủ đô của Uruguay là gì?|Montevideo
+Địa lý|Thủ đô của Croatia là gì?|Zagreb
+Địa lý|Thủ đô của Bulgaria là gì?|Sofia
+Địa lý|Thủ đô của Romania là gì?|Bucharest
+Địa lý|Thủ đô của Serbia là gì?|Belgrade
+Địa lý|Thủ đô của Séc là gì?|Prague|Praha
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): H · M · S · E · I · C|Chim sẻ
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (3 tiếng): C · T · M · C · N · C · U · H · H · I · A|Chim cánh cụt
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): O · A · D · M · O · B|Báo đốm
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): C · E · I · G · T · A|Tê giác
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): G · C · A · U · T · R · U|Gấu trúc
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): C · I · N · H · G · O · M · C|Chim công
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): G · I · A · A · D · N · B|Đại bàng
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): C · U · C · H · O · T · B · A|Bạch tuộc
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): C · U · O · U · O · H · H · N · C · N|Chuồn chuồn
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): O · T · M · A · G · N|Ong mật
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): A · C · H · I · U · A|Hải cẩu
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): G · A · N · U · A · V · N|Ngựa vằn
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): I · H · E · C · M · N|Chim én
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): C · U · M · C · H · I|Chim cú
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): O · D · M · M · D · O|Đom đóm
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): O · O · C · A · A · C|Cào cào
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): Y · N · K · G · N · H · O|Kỳ nhông
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): E · C · A · C · P · H|Cá chép
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (2 tiếng): H · A · C · I · U · M · S|Chim sâu
+Ô chữ|Xếp lại và thêm dấu để tìm con vật (3 tiếng): I · E · G · I · N · C · O · K · H · M|Chim gõ kiến
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): C · N · I · B · H · A · A|Bàn chải
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): M · C · U · B · U · T|Bút mực
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): U · O · T · E · C · H · K|Thước kẻ
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): B · D · G · A · E · N · N|Bảng đen
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): A · H · A · S · P · C · C|Cặp sách
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): N · N · D · E · I · P|Đèn pin
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): B · Y · A · A · M · Y|Máy bay
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): D · N · I · E · I · H · T · A · O|Điện thoại
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): Y · N · I · T · A · M · H|Máy tính
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): A · B · N · I · M · P · H|Bàn phím
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): X · E · T · B · U · Y|Xe buýt
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): A · H · T · U · A · O|Tàu hỏa
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): E · T · Y · M · U · O · N · U · H · B|Thuyền buồm
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): A · M · H · N · A · Y|Máy ảnh
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): Q · G · N · H · A · U · K · N · A|Khăn quàng
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): H · M · K · A · T · N · I|Kính mắt
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): O · E · P · I · D · D|Đôi dép
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (3 tiếng): H · E · M · M · U · B · O · A · I|Mũ bảo hiểm
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): N · O · I · N · B · C · U · H|Bình nước
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): Q · N · D · I · U · E · T · A|Quạt điện
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): N · L · U · T · H · A|Tủ lạnh
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): A · T · A · M · Y · I · G|Máy giặt
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): C · O · N · I · M · O|Nồi cơm
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): C · N · R · A · A · O · H|Chảo rán
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): C · E · A · O · K · I|Cái kéo
+Ô chữ|Xếp lại và thêm dấu để tìm đồ vật (2 tiếng): U · B · A · A · C · I|Cái búa
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): A · B · I · M · N · H|Bánh mì
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): C · N · H · A · U · B|Bún chả
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): M · C · O · A · T · M|Cơm tấm
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): A · N · O · C · H · B · U · N|Bánh cuốn
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): B · O · X · A · H · N · E|Bánh xèo
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): N · B · A · O · E · B · H|Bánh bèo
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): B · T · I · O · R · A · H · N|Bánh trôi
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): C · H · U · H · B · N · G · N · A|Bánh chưng
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): H · I · A · C · G · O|Chả giò
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): E · R · N · A · N · M|Nem rán
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): O · G · I · U · N · O · C|Gỏi cuốn
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): O · I · X · C · A · G|Xôi gấc
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): E · N · S · C · H · E|Chè sen
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (3 tiếng): B · N · U · T · A · N · T · H · H · U · R · G|Bánh trung thu
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): N · A · B · H · A · O · B|Bánh bao
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): N · A · H · A · B · F · N · L|Bánh flan
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): A · Q · I · U · M · G · N|Mì quảng
+Ô chữ|Xếp lại và thêm dấu để tìm món ăn (2 tiếng): O · A · C · A · L · U|Cao lầu
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): H · A · N · G · H · O · T · L · N|Thanh long
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): O · M · H · C · H · C · O · M|Chôm chôm
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): N · G · T · A · C · U · M|Măng cụt
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): A · N · U · E · G · S · I · R|Sầu riêng
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): A · U · N · A · G · C · M|Mãng cầu
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): O · U · D · L · A · I · U|Dưa lưới
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): A · U · U · A · H · D|Dưa hấu
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): N · Y · A · D · H · A · C · H|Chanh dây
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): N · E · X · H · O · M · I · G|Hồng xiêm
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): T · V · I · T · U · Q · A · E|Việt quất
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): A · Y · A · U · T · D|Dâu tây
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (3 tiếng): A · U · X · O · I · B · N · D · H · A|Bưởi da xanh
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): N · M · C · A · S · A · H|Cam sành
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): O · T · U · C · I · H · E · I · U|Chuối tiêu
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): N · A · N · G · N · L · O · H|Nhãn lồng
+Ô chữ|Xếp lại và thêm dấu để tìm trái cây (2 tiếng): O · A · U · Q · A · D|Quả đào
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): G · D · B · O · N · A|Bóng đá
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): B · B · O · N · A · G · N|Bóng bàn
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): O · N · O · R · G · B|Bóng rổ
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): Y · N · H · B · E · N · O · G · C · U|Bóng chuyền
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): U · L · N · C · O · A · G|Cầu lông
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): O · T · U · N · Q · V · A|Quần vợt
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): O · I · B · I · O · L|Bơi lội
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): M · I · U · A · K · D · E|Đấu kiếm
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): O · C · Y · H · A · A · N|Nhảy cao
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): H · Y · A · A · X · N|Nhảy xa
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (3 tiếng): X · E · D · A · U · A · P · D|Đua xe đạp
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): U · U · Y · E · N · D · H · A · T|Đua thuyền
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): G · C · N · N · B · U · A|Bắn cung
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): O · T · G · U · C · N · O|Cờ tướng
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): N · L · I · U · E · O|Leo núi
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (2 tiếng): T · R · B · N · A · T · U · O · G|Trượt băng
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (3 tiếng): E · H · P · I · A · C · C · T · U · S · Y|Chạy tiếp sức
+Ô chữ|Xếp lại và thêm dấu để tìm môn thể thao (4 tiếng): U · U · N · T · D · D · U · G · C · E · H · C|Thể dục dụng cụ
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): O · N · G · A · V · C · U|Cầu vồng
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): I · R · M · O · T · T · A|Mặt trời
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): A · G · T · A · T · M · R · N|Mặt trăng
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): I · O · G · S · N · A · O|Ngôi sao
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): N · A · H · E · H · T · I|Thiên hà
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): A · B · S · G · A · O · N|Sao băng
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): U · N · L · A · I · U|Núi lửa
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): A · D · I · O · N · U · D · G|Đại dương
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): H · C · C · O · N · U · T · A|Thác nước
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): N · G · N · S · D · O · G · O|Dòng sông
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): A · U · N · T · E · G · Y · B · T|Băng tuyết
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): S · S · E · T · M · A|Sấm sét
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): R · A · O · M · U · A|Mưa rào
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): I · B · O · U · T · R · A|Bầu trời
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): R · Y · U · N · A · G · C|Rừng cây
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): D · I · N · O · I · U|Đồi núi
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): B · N · E · I · B · I · A|Bãi biển
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): G · N · N · A · O · H · H · O|Hoàng hôn
+Ô chữ|Xếp lại và thêm dấu để tìm thiên nhiên (2 tiếng): H · N · I · B · I · H · N · M|Bình minh
+Suy luận|Hai cha con cách nhau 28 tuổi. Bốn năm trước cha gấp 5 lần tuổi con. Con nay bao nhiêu tuổi?|11|11 tuổi
+Suy luận|Đồng hồ gõ 6 tiếng trong 10 giây. Nếu các khoảng nghỉ bằng nhau, gõ 12 tiếng mất mấy giây?|22|22 giây
+Suy luận|Một sợi dây được cắt thành 9 đoạn bằng nhau trong 24 giây. Cắt từng nhát đều nhau, 15 đoạn mất mấy giây?|42|42 giây
+Suy luận|Có 10 đội bóng đá vòng tròn một lượt. Cần tổ chức bao nhiêu trận?|45|45 trận
+Suy luận|Trong nhóm, mỗi người bắt tay mỗi người khác một lần, tổng cộng 66 cái. Có mấy người?|12|12 người
+Suy luận|Hôm qua là thứ Sáu. Sau 100 ngày kể từ hôm nay là thứ mấy?|Thứ hai|Thứ 2|2
+Suy luận|Nếu ngày kia là thứ Ba, thì 17 ngày trước hôm nay là thứ mấy?|Thứ năm|Thứ 5|5
+Suy luận|Một cuộc đua có 35 người. An về thứ 12 từ cuối lên, không ai đồng hạng. An xếp thứ mấy từ đầu?|24|Thứ 24
+Suy luận|An đứng thứ 17 từ đầu và thứ 23 từ cuối trong một hàng. Hàng đó có bao nhiêu người?|39|39 người
+Suy luận|Bốn máy in 4 tờ trong 4 giây. Với cùng tốc độ, 12 máy in 36 tờ mất mấy giây?|12|12 giây
+Suy luận|Con ốc leo 5 m ban ngày rồi tụt 2 m ban đêm. Cột cao 23 m. Ngày thứ mấy ốc chạm đỉnh?|7|Ngày 7|Ngày thứ 7
+Suy luận|Một đàn vịt đi đều qua cổng, cứ 3 giây qua một con. Từ con thứ 4 đến con thứ 29 mất mấy giây?|75|75 giây
+Suy luận|Từ 1 đến 100, khi viết tất cả các số, chữ số 9 xuất hiện bao nhiêu lần?|20|20 lần
+Suy luận|Từ trang 1 đến trang 120, cần in tất cả bao nhiêu chữ số để đánh số trang?|252|252 chữ số
+Suy luận|Đánh số trang từ 1 đã dùng hết 192 chữ số. Cuốn sách có bao nhiêu trang?|100|100 trang
+Suy luận|Số có hai chữ số, tổng các chữ số bằng 11. Đảo hai chữ số thì số tăng thêm 27. Số ban đầu là gì?|47
+Suy luận|Tổng hai chữ số của một số là 13. Số đó hơn số viết ngược 45 đơn vị. Tìm số đó.|94
+Suy luận|Tìm số có 3 chữ số nhỏ nhất chia cho 5 dư 2 và chia cho 7 dư 3.|122
+Suy luận|Số nhỏ nhất lớn hơn 1, chia cho cả 3, 4 và 5 đều dư 1 là số nào?|61
+Suy luận|Có bao nhiêu số có hai chữ số mà tích hai chữ số bằng 12?|4
+Suy luận|Từ các chữ số 0, 1, 2, 3 lập được bao nhiêu số có 3 chữ số khác nhau?|18
+Suy luận|Có bao nhiêu cách chọn hai bạn từ nhóm 8 người, không phân biệt thứ tự?|28
+Suy luận|Có 4 đôi tất khác màu nhau. Lấy trong tối tối thiểu mấy chiếc để chắc chắn có một đôi cùng màu?|5|5 chiếc
+Suy luận|Một hộp có 6 bi đỏ, 5 bi xanh, 4 bi vàng. Lấy ít nhất mấy viên để chắc chắn có 2 viên đỏ?|11|11 viên
+Suy luận|Có 3 con mèo ăn 3 con cá trong 3 phút. Cùng tốc độ, 9 con mèo ăn 27 con cá mất mấy phút?|9|9 phút
+Suy luận|Một cây cầu dài 180 m. Tàu dài 120 m chạy 54 km/h. Từ lúc đầu tàu vào đến khi đuôi tàu ra mất mấy giây?|20|20 giây
+Suy luận|Hai xe cách nhau 180 km, chạy ngược chiều về phía nhau với tốc độ 40 và 50 km/h. Sau mấy phút gặp nhau?|120|120 phút
+Suy luận|Một vòi đầy bể trong 3 giờ, vòi khác trong 6 giờ. Cả hai cùng mở, bể rỗng đầy sau mấy phút?|120|120 phút
+Suy luận|Vòi cấp đầy bể trong 4 giờ, vòi xả cạn bể trong 12 giờ. Mở cả hai cùng lúc, bể rỗng đầy sau mấy giờ?|6|6 giờ
+Suy luận|Bèo phủ kín hồ sau 30 ngày, mỗi ngày diện tích tăng gấp đôi. Cuối ngày nào bèo phủ một phần tư hồ?|28|Ngày 28
+Suy luận|Tổng 5 số lẻ liên tiếp bằng 145. Số lớn nhất là bao nhiêu?|33
+Suy luận|Trung bình của 6 số là 18. Bỏ một số, trung bình còn 16. Số bị bỏ là bao nhiêu?|28
+Suy luận|Bây giờ là 3 giờ 30 phút. Góc nhỏ giữa kim giờ và kim phút bằng bao nhiêu độ?|75|75 độ
+Suy luận|Lúc 8 giờ 20 phút, góc nhỏ giữa hai kim đồng hồ bằng bao nhiêu độ?|130|130 độ
+Suy luận|Gấp đôi một tờ giấy 6 lần, mỗi lần gấp toàn bộ xấp. Theo lý thuyết có bao nhiêu lớp?|64|64 lớp
+Suy luận|Xếp 9 hình vuông nhỏ thành lưới 3 × 3. Đếm cả hình lớn, có bao nhiêu hình vuông theo đường lưới?|14
+Suy luận|Có bao nhiêu hình chữ nhật, kể cả hình vuông, theo đường kẻ của lưới 2 hàng 3 cột?|18
+Suy luận|Một khối lập phương sơn cả 6 mặt được cắt thành 27 khối nhỏ bằng nhau. Mấy khối có đúng 2 mặt sơn?|12
+Suy luận|Một khối lập phương sơn ngoài được chia thành 64 khối nhỏ bằng nhau. Bao nhiêu khối không dính sơn?|8
+Suy luận|Bánh và hộp giá 110 nghìn, bánh đắt hơn hộp 100 nghìn. Hộp giá mấy nghìn đồng?|5|5 nghìn|5000
+Suy luận|Một món hàng tăng giá 25% rồi giảm 20% trên giá mới. Giá cuối bằng bao nhiêu phần trăm giá gốc?|100|100%
+Suy luận|Ba ngày liên tiếp có tổng số thứ tự ngày trong cùng tháng là 57. Ngày đầu là ngày mấy?|18|Ngày 18
+Suy luận|Trên đường thẳng có 8 điểm phân biệt. Có bao nhiêu đoạn thẳng nối hai điểm trong số đó?|28
+Suy luận|Một chiếc đồng hồ chậm 4 phút mỗi giờ thực. Chỉnh đúng lúc 7 giờ, đến 13 giờ thực nó chỉ mấy giờ?|12 giờ 36 phút|12:36|12h36
+Suy luận|Viết liền các số nguyên dương từ 1 trở đi. Chữ số thứ 15 là chữ số nào?|2
+Ghép từ|Tìm tiếng chung: “học …” là người đi học, “… vật” là cơ thể sống.|sinh
+Ghép từ|Tìm tiếng chung: “bình …” là lúc mặt trời mọc, “… bạch” nghĩa là rõ ràng.|minh
+Ghép từ|Tìm tiếng chung: “bất …” là thình lình, “… vực” là chưa tin hẳn.|ngờ
+Ghép từ|Điền cùng một tiếng: “độc …” là người đọc, “… thuyết” là điều được tạm coi là đúng để nghiên cứu.|giả
+Ghép từ|Điền cùng một tiếng: “kịch …” là văn bản cho vở diễn, “… đồ” mô tả lãnh thổ.|bản
+Ghép từ|Tiếng nào ghép sau “địa” thành môn học về Trái Đất và trước “luận” thành hệ thống quan điểm?|lý|lí
+Ghép từ|Điền cùng một tiếng: “nhân …” là người trong truyện, “… liệu” là thứ dùng để chế tạo.|vật
+Ghép từ|Điền cùng một tiếng: “bác …” là người chữa bệnh, “… tử” là người dự thi thời xưa.|sĩ
+Ghép từ|Tìm tiếng chung: “vô …” là không có hạn cuối, “… hán” là thiếu mưa kéo dài.|hạn
+Ghép từ|Điền cùng một tiếng: “thành …” là đạt mục tiêu, “… dân” là người mang quốc tịch một nước.|công
+Ghép từ|Tìm tiếng chung: “tự …” là tin vào bản thân, “… tức” là thông tin về sự việc mới xảy ra.|tin
+Ghép từ|Tìm tiếng chung: “bút …” là tên dùng khi viết, “… quả” là kết quả đạt được so với mục tiêu.|hiệu
+Ghép từ|Điền cùng một tiếng: “nội …” là phần bên trong nhà, “… bại” nghĩa là không thành công.|thất
+Ghép từ|Điền cùng một tiếng: “hạnh …” là trạng thái vui sướng, “… lợi” chỉ lợi ích được hưởng.|phúc
+Ghép từ|Điền cùng một tiếng: “quốc …” là cờ của một nước, “… thi” là đợt tổ chức thi.|kỳ|kì
+Ghép từ|Điền cùng một tiếng: “di …” là thứ thế hệ trước để lại, “… xuất” là làm ra sản phẩm.|sản
+Ghép từ|Tìm tiếng chung: “sân …” là nơi máy bay cất cánh, “… hơi” là chất lỏng chuyển thành hơi.|bay
+Ghép từ|Điền cùng một tiếng: “bài …” là ca khúc, “… ru” là cất giọng dỗ em ngủ.|hát
+Từ hai nghĩa|Từ nào vừa là bộ phận của chân, vừa là vật mềm kê đầu khi ngủ?|gối
+Từ hai nghĩa|Từ nào vừa chỉ bộ phận nối đầu với thân, vừa có nghĩa là xưa cũ?|cổ
+Từ hai nghĩa|Từ nào vừa chỉ một loại hạt dùng nấu chè, vừa chỉ việc thi thành công?|đậu|đỗ
+Từ hai nghĩa|Từ nào vừa chỉ phần sắc của dao, vừa chỉ bộ phận cảm nhận vị giác?|lưỡi
+Từ hai nghĩa|Từ nào vừa chỉ nơi giao hai mặt tường, vừa chỉ hình tạo bởi hai tia chung gốc?|góc
+Từ hai nghĩa|Từ nào vừa chỉ đồ dùng để ngồi, vừa dùng trong cách nói “giữ …” chỉ việc giữ chức vụ?|ghế
+Từ hai nghĩa|Từ nào vừa chỉ vật để viết phấn trong lớp, vừa là đơn vị tiền tệ của Anh?|bảng
+Từ hai nghĩa|Từ nào vừa là tên một mùa, vừa là động từ trái nghĩa với chi tiền?|thu
+Từ hai nghĩa|Từ nào ghép sau “cá” thành tên loài vật và sau “sao” thành từ chỉ việc tạo bản giống bản gốc?|chép
+Từ hai nghĩa|Từ nào vừa chỉ phần dài phía sau của con vật, vừa chỉ phần cuối của một đoàn tàu?|đuôi
+Từ vựng|Từ láy nào bắt đầu bằng “bâng”, chỉ cảm giác xao xuyến, nhớ nhung khó tả?|bâng khuâng
+Từ vựng|Từ láy nào bắt đầu bằng “khắc”, chỉ nỗi mong nhớ dai dẳng, day dứt?|khắc khoải
+Từ vựng|Từ láy nào bắt đầu bằng “lấp”, tả ánh sáng lúc lóe lên lúc mờ đi như các vì sao?|lấp lánh
+Từ vựng|Từ láy bắt đầu bằng “ngoằn” tả đường uốn khúc quanh co là gì?|ngoằn ngoèo
+Từ vựng|Từ láy bắt đầu bằng “chênh” tả vật cao, dễ mất thăng bằng là gì?|chênh vênh
+Từ vựng|Từ láy bắt đầu bằng “lững” tả đám mây trôi chậm, có vẻ không vội vã?|lững lờ
+Từ vựng|Từ láy bắt đầu bằng “thăm” tả khoảng sâu hun hút, khó nhìn thấy đáy?|thăm thẳm
+Từ vựng|Từ láy bắt đầu bằng “mênh” diễn tả không gian rất rộng, tưởng như không có giới hạn?|mênh mông
+Từ vựng|Từ láy bắt đầu bằng “xao” chỉ tâm trạng rộn lên vì cảm xúc mạnh?|xao xuyến
+Từ vựng|Từ láy bắt đầu bằng “ngỡ” tả trạng thái bất ngờ, chưa kịp hiểu chuyện gì xảy ra?|ngỡ ngàng
+Từ vựng|Từ láy bắt đầu bằng “lác” diễn tả sự thưa thớt, chỗ này chỗ kia mới có một vài thứ?|lác đác
+Từ vựng|Từ láy bắt đầu bằng “bối” chỉ trạng thái lúng túng, chưa biết xử trí thế nào?|bối rối
+Từ vựng|Từ láy bắt đầu bằng “dè” chỉ thái độ cẩn thận, không dám hành động vội vàng?|dè dặt
+Từ vựng|Từ láy bắt đầu bằng “tỉ” chỉ cách làm cẩn thận đến từng chi tiết nhỏ?|tỉ mỉ
+Từ vựng|Từ láy bắt đầu bằng “lặng” tả cách làm điều gì đó âm thầm, không gây chú ý?|lặng lẽ
+Đảo từ|Sắp xếp thành câu quen thuộc: muối / đem / biển / bỏ|Đem muối bỏ biển
+Giải mã|Đoán câu quen thuộc qua chữ đầu: M_ K__ Đ__ B_|Mò kim đáy bể
+Đảo từ|Sắp xếp thành câu quen thuộc: núi / này / núi / đứng / nọ / trông|Đứng núi này trông núi nọ
+Giải mã|Đoán câu quen thuộc qua chữ đầu: N___ Đ__ C___ M__ N___|Nước đến chân mới nhảy
+Đảo từ|Sắp xếp thành câu quen thuộc: hai / tay / cá / bắt|Bắt cá hai tay
+Giải mã|Đoán câu quen thuộc qua chữ đầu: T__ C__ S__ S__ B__ C__ C_ R_|Thả con săn sắt bắt con cá rô
+Đảo từ|Sắp xếp thành câu quen thuộc: rừng / về / củi / chở|Chở củi về rừng
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Ế__ N___ Đ__ G____|Ếch ngồi đáy giếng
+Đảo từ|Sắp xếp thành câu quen thuộc: ngựa / cưỡi / hoa / xem|Cưỡi ngựa xem hoa
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ__ G__ T__ T___|Đàn gảy tai trâu
+Đảo từ|Sắp xếp thành câu quen thuộc: khoai / nước / đổ / lá|Nước đổ lá khoai
+Giải mã|Đoán câu quen thuộc qua chữ đầu: V___ Á_ C__ N____ X__ L___|Vạch áo cho người xem lưng
+Đảo từ|Sắp xếp thành câu quen thuộc: chiều / gió / chiều / nào / ấy / che|Gió chiều nào che chiều ấy
+Giải mã|Đoán câu quen thuộc qua chữ đầu: H_ M____ C__ S___|Há miệng chờ sung
+Đảo từ|Sắp xếp thành câu quen thuộc: ra / vắt / nước / chày / cổ|Vắt cổ chày ra nước
+Giải mã|Đoán câu quen thuộc qua chữ đầu: C___ L__ T__ B__|Chân lấm tay bùn
+Đảo từ|Sắp xếp thành câu quen thuộc: cháo / bát / ăn / đá|Ăn cháo đá bát
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ___ T____ B_ D__|Đánh trống bỏ dùi
+Đảo từ|Sắp xếp thành câu quen thuộc: thác / xuống / ghềnh / lên|Lên thác xuống ghềnh
+Giải mã|Đoán câu quen thuộc qua chữ đầu: M____ N__ M_ B___ M__ B_ D__ G__|Miệng nam mô bụng một bồ dao găm
+Đảo từ|Sắp xếp thành câu quen thuộc: nửa / kẻ / cân / tám / người / lạng|Kẻ tám lạng người nửa cân
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ__ V__ Đ___ C____|Đầu voi đuôi chuột
+Đảo từ|Sắp xếp thành câu quen thuộc: to / thùng / rỗng / kêu|Thùng rỗng kêu to
+Giải mã|Đoán câu quen thuộc qua chữ đầu: R__ Ô__ N_ C__ C__ B_ K__|Râu ông nọ cắm cằm bà kia
+Đảo từ|Sắp xếp thành câu quen thuộc: xuôi / ngược / trống / thổi / đánh / kèn|Trống đánh xuôi kèn thổi ngược
+Giải mã|Đoán câu quen thuộc qua chữ đầu: B__ A__ E_ X_ M__ L___ G____ G__|Bán anh em xa mua láng giềng gần
+Đảo từ|Sắp xếp thành câu quen thuộc: trong / đi / bụng / guốc|Đi guốc trong bụng
+Giải mã|Đoán câu quen thuộc qua chữ đầu: B___ C___ N__ V__|Bình chân như vại
+Đảo từ|Sắp xếp thành câu quen thuộc: gậy / bánh / xe / chọc|Chọc gậy bánh xe
+Giải mã|Đoán câu quen thuộc qua chữ đầu: M__ C___ Đ__ V___|Một công đôi việc
+Đảo từ|Sắp xếp thành câu quen thuộc: mười / ý / chín / người|Chín người mười ý
+Giải mã|Đoán câu quen thuộc qua chữ đầu: D__ N___ D__ M__|Dãi nắng dầm mưa
+Đảo từ|Sắp xếp thành câu quen thuộc: góc / chân / bể / trời|Chân trời góc bể
+Giải mã|Đoán câu quen thuộc qua chữ đầu: T__ V___ M___ R___|Tai vách mạch rừng
+Đảo từ|Sắp xếp thành câu quen thuộc: béo / cò / đục / nước|Đục nước béo cò
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ___ R__ Đ___ C_|Đánh rắn động cỏ
+Đảo từ|Sắp xếp thành câu quen thuộc: nổi / bảy / chìm / ba|Ba chìm bảy nổi
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ___ V__ Đ__ T___|Được voi đòi tiên
+Đảo từ|Sắp xếp thành câu quen thuộc: cắn / nhà / gà / rắn / cõng|Cõng rắn cắn gà nhà
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Ă_ C__ N__ V__ T_ V_ H___ T___|Ăn cơm nhà vác tù và hàng tổng
+Đảo từ|Sắp xếp thành câu quen thuộc: giấu / ném / tay / đá|Ném đá giấu tay
+Giải mã|Đoán câu quen thuộc qua chữ đầu: N___ O__ T__ Á_|Nuôi ong tay áo
+Đảo từ|Sắp xếp thành câu quen thuộc: phải / đâm / lao / lao / theo|Đâm lao phải theo lao
+Giải mã|Đoán câu quen thuộc qua chữ đầu: N__ G__ N__ M__|Nằm gai nếm mật
+Đảo từ|Sắp xếp thành câu quen thuộc: chạy / tô / đèn / ô / cầm / trước|Cầm đèn chạy trước ô tô
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ___ Ă_ C_ N__ V_ K____|Được ăn cả ngã về không
+Đảo từ|Sắp xếp thành câu quen thuộc: con / cha / nấy / nào|Cha nào con nấy
+Giải mã|Đoán câu quen thuộc qua chữ đầu: T___ D__ V__ L__|Thêm dầu vào lửa
+Đảo từ|Sắp xếp thành câu quen thuộc: ông / lưng / ông / gậy / đập|Gậy ông đập lưng ông
+Giải mã|Đoán câu quen thuộc qua chữ đầu: R__ D__ Đ___ R___|Rút dây động rừng
+Đảo từ|Sắp xếp thành câu quen thuộc: ruồi / chó / ngáp / phải|Chó ngáp phải ruồi
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ___ M__ C___ S__|Đứng mũi chịu sào
+Đảo từ|Sắp xếp thành câu quen thuộc: nước / bước / đi / đường|Đường đi nước bước
+Giải mã|Đoán câu quen thuộc qua chữ đầu: M__ N___ H__ S____|Một nắng hai sương
+Đảo từ|Sắp xếp thành câu quen thuộc: rụng / về / cội / lá|Lá rụng về cội
+Giải mã|Đoán câu quen thuộc qua chữ đầu: C_ L__ N___ C_ B_|Cá lớn nuốt cá bé
+Đảo từ|Sắp xếp thành câu quen thuộc: sói / dạ / lang / lòng|Lòng lang dạ sói
+Giải mã|Đoán câu quen thuộc qua chữ đầu: G___ C_ C___ T___|Giận cá chém thớt
+Đảo từ|Sắp xếp thành câu quen thuộc: mới / hay / đường / ngựa / biết / xa|Đường xa mới biết ngựa hay
+Giải mã|Đoán câu quen thuộc qua chữ đầu: N___ T__ N___ M_ T__ M_|Ngưu tầm ngưu mã tầm mã
+Đảo từ|Sắp xếp thành câu quen thuộc: thỏ / đợi / cây / ôm|Ôm cây đợi thỏ
+Giải mã|Đoán câu quen thuộc qua chữ đầu: H_ P__ S___ H_ T_|Hổ phụ sinh hổ tử
+Đảo từ|Sắp xếp thành câu quen thuộc: ruột / ngựa / thẳng / như|Thẳng như ruột ngựa
+Giải mã|Đoán câu quen thuộc qua chữ đầu: M___ V_ G__ B__ V_ T___|Mạnh vì gạo bạo vì tiền
+Đảo từ|Sắp xếp thành câu quen thuộc: bạc / biển / rừng / vàng|Rừng vàng biển bạc
+Giải mã|Đoán câu quen thuộc qua chữ đầu: C__ K____ L___ C___ K____ N___|Cơm không lành canh không ngọt
+Đảo từ|Sắp xếp thành câu quen thuộc: họ / bắt / quàng / làm / người / thấy / sang|Thấy người sang bắt quàng làm họ
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Q___ L__ C__ C___|Quýt làm cam chịu
+Đảo từ|Sắp xếp thành câu quen thuộc: đen / thay / trắng / đổi|Đổi trắng thay đen
+Giải mã|Đoán câu quen thuộc qua chữ đầu: K___ P___ T__ X_|Khẩu phật tâm xà
+Đảo từ|Sắp xếp thành câu quen thuộc: cam / cộng / khổ / đồng|Đồng cam cộng khổ
+Giải mã|Đoán câu quen thuộc qua chữ đầu: K_ C__ G__ B_ G__|Kẻ cắp gặp bà già
+Đảo từ|Sắp xếp thành câu quen thuộc: lần / không / chẳng / người / ăn / hết / ra / kẻ|Kẻ ăn không hết người lần chẳng ra
+Giải mã|Đoán câu quen thuộc qua chữ đầu: T____ V_ D__ G__ V_ D__|Tránh vỏ dưa gặp vỏ dừa
+Đảo từ|Sắp xếp thành câu quen thuộc: độc / trị / độc / lấy|Lấy độc trị độc
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Đ_ Đ__ C_ N___ G__ M_|Đi đêm có ngày gặp ma
+Đảo từ|Sắp xếp thành câu quen thuộc: đằng / chân / đằng / được / đầu / lân|Được đằng chân lân đằng đầu
+Giải mã|Đoán câu quen thuộc qua chữ đầu: B__ S_ G_ C___|Bút sa gà chết
+Đảo từ|Sắp xếp thành câu quen thuộc: có / chứng / nói / sách / mách / có|Nói có sách mách có chứng
+Giải mã|Đoán câu quen thuộc qua chữ đầu: C__ C__ B___ C_|Cây cao bóng cả
+Đảo từ|Sắp xếp thành câu quen thuộc: rầu / nồi / con / canh / làm / một / sâu|Một con sâu làm rầu nồi canh
+Giải mã|Đoán câu quen thuộc qua chữ đầu: K___ N__ D__ C__|Khôn nhà dại chợ
+Đảo từ|Sắp xếp thành câu quen thuộc: cơm / gắp / mắm / liệu|Liệu cơm gắp mắm
+Giải mã|Đoán câu quen thuộc qua chữ đầu: L__ N__ G__ B__|Lời nói gió bay
+Đảo từ|Sắp xếp thành câu quen thuộc: xa / ngõ / gần / nhà|Gần nhà xa ngõ
+Giải mã|Đoán câu quen thuộc qua chữ đầu: B__ M__ C__ Đ__ B__ L___ C__ T___|Bán mặt cho đất bán lưng cho trời
+Đảo từ|Sắp xếp thành câu quen thuộc: chiến / bách / thắng / bách|Bách chiến bách thắng
+Giải mã|Đoán câu quen thuộc qua chữ đầu: H__ Đ_ Đ__ V__ H___|Học đi đôi với hành
+Đảo từ|Sắp xếp thành câu quen thuộc: đuôi / đầu / lọt / xuôi|Đầu xuôi đuôi lọt
+Giải mã|Đoán câu quen thuộc qua chữ đầu: B__ B___ M__ N__|Bốn biển một nhà
+Đảo từ|Sắp xếp thành câu quen thuộc: con / mẹ / vuông / tròn|Mẹ tròn con vuông
+Giải mã|Đoán câu quen thuộc qua chữ đầu: N_ C__ Ấ_ Á_|No cơm ấm áo
+Đảo từ|Sắp xếp thành câu quen thuộc: khúc / sông / người / có / lúc / có|Sông có khúc người có lúc
+Giải mã|Đoán câu quen thuộc qua chữ đầu: T___ H__ K____ B___ T__ Q___|Trăm hay không bằng tay quen
+Đảo từ|Sắp xếp thành câu quen thuộc: nói / vịt / bà / gà / ông / nói|Ông nói gà bà nói vịt
+Giải mã|Đoán câu quen thuộc qua chữ đầu: Ă_ C__ N__ R__ C__ Ấ_|Ăn cây nào rào cây ấy
+Đảo từ|Sắp xếp thành câu quen thuộc: làm / mới / chuồng / bò / mất / lo|Mất bò mới lo làm chuồng
+Tìm số|Tổng hai số bằng 29, hiệu bằng 5. Tích hai số đó là bao nhiêu?|204
+Tính ngược|Một số cộng 5, nhân 3 rồi trừ 12 được 54. Tìm số ấy.|17
+Tuổi tác|Hiện mẹ gấp 3 lần tuổi con. Sau 12 năm mẹ gấp đôi tuổi con. Hiện mẹ bao nhiêu tuổi?|36|36 tuổi
+Mua sắm|Sau khi giảm 20% rồi trừ tiếp 5 nghìn, giá còn 91 nghìn. Giá gốc là mấy nghìn đồng?|120|120 nghìn|120000
+Hình học|Hình chữ nhật có chu vi 58 cm. Chiều dài hơn chiều rộng 5 cm. Diện tích bằng bao nhiêu cm²?|204|204 cm2
+Đếm cách|Có 5 màu áo và 3 màu quần. Mỗi bộ gồm một áo một quần. Loại bỏ 2 bộ thì còn mấy bộ khác nhau?|13
+Đếm cách|Một đa giác lồi có 7 đỉnh. Có bao nhiêu đường chéo?|14
+Chuyển động|Xe chạy 50 km/h trong 36 phút, rồi chạy 24 km/h trong nửa giờ. Tổng quãng đường bao nhiêu km?|42|42 km
+Thời gian|Phim bắt đầu lúc 17 giờ 45, dài 93 phút. Phim kết thúc lúc mấy giờ? Nhập dạng giờ:phút.|19:18|19h18|19 giờ 18 phút
+Trung bình|Trung bình 5 số là 12. Thêm một số thì trung bình tăng 2. Số thêm vào là bao nhiêu?|24
+Lập luận|Có 17 xe đạp và xe ba bánh, tổng cộng 39 bánh. Hỏi có mấy xe đạp?|12|12 xe
+Lập luận|Một bãi có 17 xe máy 2 bánh và ô tô 4 bánh, đếm được 58 bánh. Có bao nhiêu ô tô?|12|12 xe
+Phân số|Một người đọc 1/3 cuốn sách, rồi đọc nửa số trang còn lại. Còn 17 trang chưa đọc. Sách dày mấy trang?|51|51 trang
+Phân số|Bình đầy 3/4 dung tích. Rót ra 10 lít thì còn 1/2 dung tích. Bình chứa tối đa bao nhiêu lít?|40|40 lít
+Dãy số|Bắt đầu từ 5, mỗi bước nhân 2 rồi trừ 1. Sau 4 bước nhận được số nào?|65
+Dãy số|Tổng các số nguyên từ 5 đến 25, tính cả hai đầu, bằng bao nhiêu?|315
+Thời gian|Hai chuông cùng reo lúc 8 giờ, sau đó cứ 5 và 6 phút lại reo. Sau bao nhiêu phút chúng lại cùng reo lần đầu?|30|30 phút
+Hình học|Tăng cạnh hình vuông thêm 2 cm thì diện tích tăng 52 cm². Cạnh ban đầu bao nhiêu cm?|12|12 cm
+Tính ngược|Sau khi tăng 25%, số người tham gia là 85. Trước khi tăng có bao nhiêu người?|68|68 người
+Đếm cách|Có bao nhiêu số nguyên từ 1 đến 100 chia hết cho 3 nhưng không chia hết cho 6?|17
+Đếm cách|Có bao nhiêu số từ 1 đến 90 chia hết cho 4 hoặc 6, tính mỗi số một lần?|30
+Năng suất|5 thợ làm xong một việc trong 14 ngày. Cùng năng suất, 10 thợ làm xong việc đó trong mấy ngày?|7|7 ngày
+Tính ngược|Một món đồ giảm 10% hai lần liên tiếp, còn 405 nghìn. Giá gốc bao nhiêu nghìn đồng?|500|500 nghìn|500000
+Năng suất|5 máy làm được 120 sản phẩm trong 6 giờ. Cùng tốc độ, 7 máy làm được bao nhiêu sản phẩm trong 5 giờ?|140
+Chuyển động|Xe đi cùng quãng đường, lượt đi 30 km/h, về 60 km/h. Quãng đường một chiều 60 km. Tổng thời gian mấy phút?|180|180 phút
+Tuổi tác|Tổng tuổi hai anh em hiện nay là 29. Anh hơn em 5 tuổi. Sau 3 năm em bao nhiêu tuổi?|15|15 tuổi
+Tỉ lệ|Tỉ lệ bi xanh và đỏ là 3 : 5. Bi đỏ nhiều hơn xanh 10 viên. Có tất cả bao nhiêu viên?|40|40 viên
+Tỉ lệ|Bản đồ tỉ lệ 1 : 500000. Hai điểm cách nhau 3 cm trên bản đồ thì ngoài thực địa cách bao nhiêu km?|15|15 km
+Tính nhanh|Tính nhẩm: 99 × 101 − 9000 bằng bao nhiêu?|999
+Tìm số|Ba số chẵn liên tiếp có tổng 72. Tích số nhỏ nhất với số lớn nhất bằng bao nhiêu?|572
+Lập luận|Có 12 người, mỗi người tặng mỗi người khác một tấm thiệp. Cần tất cả bao nhiêu tấm?|132
+Hình học|Khối lập phương cạnh 5 cm sơn ngoài, cắt thành khối cạnh 1 cm. Mấy khối nhỏ có đúng một mặt sơn?|54
+Tìm số|Tổng hai số bằng 36, hiệu bằng 6. Tích hai số đó là bao nhiêu?|315
+Tính ngược|Một số cộng 6, nhân 4 rồi trừ 15 được 93. Tìm số ấy.|21
+Tuổi tác|Hiện mẹ gấp 3 lần tuổi con. Sau 15 năm mẹ gấp đôi tuổi con. Hiện mẹ bao nhiêu tuổi?|45|45 tuổi
+Mua sắm|Sau khi giảm 20% rồi trừ tiếp 6 nghìn, giá còn 114 nghìn. Giá gốc là mấy nghìn đồng?|150|150 nghìn|150000
+Hình học|Hình chữ nhật có chu vi 72 cm. Chiều dài hơn chiều rộng 6 cm. Diện tích bằng bao nhiêu cm²?|315|315 cm2
+Đếm cách|Có 6 màu áo và 4 màu quần. Mỗi bộ gồm một áo một quần. Loại bỏ 3 bộ thì còn mấy bộ khác nhau?|21
+Đếm cách|Một đa giác lồi có 8 đỉnh. Có bao nhiêu đường chéo?|20
+Chuyển động|Xe chạy 60 km/h trong 36 phút, rồi chạy 30 km/h trong nửa giờ. Tổng quãng đường bao nhiêu km?|51|51 km
+Thời gian|Phim bắt đầu lúc 18 giờ 45, dài 96 phút. Phim kết thúc lúc mấy giờ? Nhập dạng giờ:phút.|20:21|20h21|20 giờ 21 phút
+Trung bình|Trung bình 6 số là 15. Thêm một số thì trung bình tăng 2. Số thêm vào là bao nhiêu?|29
+Lập luận|Có 21 xe đạp và xe ba bánh, tổng cộng 48 bánh. Hỏi có mấy xe đạp?|15|15 xe
+Lập luận|Một bãi có 21 xe máy 2 bánh và ô tô 4 bánh, đếm được 72 bánh. Có bao nhiêu ô tô?|15|15 xe
+Phân số|Một người đọc 1/3 cuốn sách, rồi đọc nửa số trang còn lại. Còn 21 trang chưa đọc. Sách dày mấy trang?|63|63 trang
+Phân số|Bình đầy 3/4 dung tích. Rót ra 12 lít thì còn 1/2 dung tích. Bình chứa tối đa bao nhiêu lít?|48|48 lít
+Dãy số|Bắt đầu từ 6, mỗi bước nhân 2 rồi trừ 1. Sau 4 bước nhận được số nào?|81
+Dãy số|Tổng các số nguyên từ 6 đến 26, tính cả hai đầu, bằng bao nhiêu?|336
+Thời gian|Hai chuông cùng reo lúc 8 giờ, sau đó cứ 6 và 7 phút lại reo. Sau bao nhiêu phút chúng lại cùng reo lần đầu?|42|42 phút
+Hình học|Tăng cạnh hình vuông thêm 2 cm thì diện tích tăng 64 cm². Cạnh ban đầu bao nhiêu cm?|15|15 cm
+Tính ngược|Sau khi tăng 25%, số người tham gia là 90. Trước khi tăng có bao nhiêu người?|72|72 người
+Đếm cách|Có bao nhiêu số nguyên từ 1 đến 117 chia hết cho 3 nhưng không chia hết cho 6?|20
+Đếm cách|Có bao nhiêu số từ 1 đến 102 chia hết cho 4 hoặc 6, tính mỗi số một lần?|34
+Năng suất|6 thợ làm xong một việc trong 16 ngày. Cùng năng suất, 12 thợ làm xong việc đó trong mấy ngày?|8|8 ngày
+Tính ngược|Một món đồ giảm 10% hai lần liên tiếp, còn 486 nghìn. Giá gốc bao nhiêu nghìn đồng?|600|600 nghìn|600000
+Năng suất|6 máy làm được 144 sản phẩm trong 6 giờ. Cùng tốc độ, 8 máy làm được bao nhiêu sản phẩm trong 5 giờ?|160
+Chuyển động|Xe đi cùng quãng đường, lượt đi 30 km/h, về 60 km/h. Quãng đường một chiều 75 km. Tổng thời gian mấy phút?|225|225 phút
+Tuổi tác|Tổng tuổi hai anh em hiện nay là 36. Anh hơn em 6 tuổi. Sau 4 năm em bao nhiêu tuổi?|19|19 tuổi
+Tỉ lệ|Tỉ lệ bi xanh và đỏ là 3 : 5. Bi đỏ nhiều hơn xanh 12 viên. Có tất cả bao nhiêu viên?|48|48 viên
+Tỉ lệ|Bản đồ tỉ lệ 1 : 600000. Hai điểm cách nhau 4 cm trên bản đồ thì ngoài thực địa cách bao nhiêu km?|24|24 km
+Tính nhanh|Tính nhẩm: 98 × 102 − 9000 bằng bao nhiêu?|996
+Tìm số|Ba số chẵn liên tiếp có tổng 90. Tích số nhỏ nhất với số lớn nhất bằng bao nhiêu?|896
+Lập luận|Có 15 người, mỗi người tặng mỗi người khác một tấm thiệp. Cần tất cả bao nhiêu tấm?|210
+Hình học|Khối lập phương cạnh 6 cm sơn ngoài, cắt thành khối cạnh 1 cm. Mấy khối nhỏ có đúng một mặt sơn?|96
+Tìm số|Tổng hai số bằng 43, hiệu bằng 7. Tích hai số đó là bao nhiêu?|450
+Tính ngược|Một số cộng 7, nhân 5 rồi trừ 18 được 142. Tìm số ấy.|25
+Tuổi tác|Hiện mẹ gấp 3 lần tuổi con. Sau 18 năm mẹ gấp đôi tuổi con. Hiện mẹ bao nhiêu tuổi?|54|54 tuổi
+Mua sắm|Sau khi giảm 20% rồi trừ tiếp 7 nghìn, giá còn 137 nghìn. Giá gốc là mấy nghìn đồng?|180|180 nghìn|180000
+Hình học|Hình chữ nhật có chu vi 86 cm. Chiều dài hơn chiều rộng 7 cm. Diện tích bằng bao nhiêu cm²?|450|450 cm2
+Đếm cách|Có 7 màu áo và 5 màu quần. Mỗi bộ gồm một áo một quần. Loại bỏ 4 bộ thì còn mấy bộ khác nhau?|31
+Đếm cách|Một đa giác lồi có 9 đỉnh. Có bao nhiêu đường chéo?|27
+Chuyển động|Xe chạy 70 km/h trong 36 phút, rồi chạy 36 km/h trong nửa giờ. Tổng quãng đường bao nhiêu km?|60|60 km
+Thời gian|Phim bắt đầu lúc 19 giờ 45, dài 99 phút. Phim kết thúc lúc mấy giờ? Nhập dạng giờ:phút.|21:24|21h24|21 giờ 24 phút
+Trung bình|Trung bình 7 số là 18. Thêm một số thì trung bình tăng 2. Số thêm vào là bao nhiêu?|34
+Lập luận|Có 25 xe đạp và xe ba bánh, tổng cộng 57 bánh. Hỏi có mấy xe đạp?|18|18 xe
+Lập luận|Một bãi có 25 xe máy 2 bánh và ô tô 4 bánh, đếm được 86 bánh. Có bao nhiêu ô tô?|18|18 xe
+Phân số|Một người đọc 1/3 cuốn sách, rồi đọc nửa số trang còn lại. Còn 25 trang chưa đọc. Sách dày mấy trang?|75|75 trang
+Phân số|Bình đầy 3/4 dung tích. Rót ra 14 lít thì còn 1/2 dung tích. Bình chứa tối đa bao nhiêu lít?|56|56 lít
+Dãy số|Bắt đầu từ 7, mỗi bước nhân 2 rồi trừ 1. Sau 4 bước nhận được số nào?|97
+Dãy số|Tổng các số nguyên từ 7 đến 27, tính cả hai đầu, bằng bao nhiêu?|357
+Thời gian|Hai chuông cùng reo lúc 8 giờ, sau đó cứ 7 và 8 phút lại reo. Sau bao nhiêu phút chúng lại cùng reo lần đầu?|56|56 phút
+Hình học|Tăng cạnh hình vuông thêm 2 cm thì diện tích tăng 76 cm². Cạnh ban đầu bao nhiêu cm?|18|18 cm
+Tính ngược|Sau khi tăng 25%, số người tham gia là 95. Trước khi tăng có bao nhiêu người?|76|76 người
+Đếm cách|Có bao nhiêu số nguyên từ 1 đến 134 chia hết cho 3 nhưng không chia hết cho 6?|22
+Đếm cách|Có bao nhiêu số từ 1 đến 114 chia hết cho 4 hoặc 6, tính mỗi số một lần?|38
+Năng suất|7 thợ làm xong một việc trong 18 ngày. Cùng năng suất, 14 thợ làm xong việc đó trong mấy ngày?|9|9 ngày
+Tính ngược|Một món đồ giảm 10% hai lần liên tiếp, còn 567 nghìn. Giá gốc bao nhiêu nghìn đồng?|700|700 nghìn|700000
+Năng suất|7 máy làm được 168 sản phẩm trong 6 giờ. Cùng tốc độ, 9 máy làm được bao nhiêu sản phẩm trong 5 giờ?|180
+Chuyển động|Xe đi cùng quãng đường, lượt đi 30 km/h, về 60 km/h. Quãng đường một chiều 90 km. Tổng thời gian mấy phút?|270|270 phút
+Tuổi tác|Tổng tuổi hai anh em hiện nay là 43. Anh hơn em 7 tuổi. Sau 5 năm em bao nhiêu tuổi?|23|23 tuổi
+Tỉ lệ|Tỉ lệ bi xanh và đỏ là 3 : 5. Bi đỏ nhiều hơn xanh 14 viên. Có tất cả bao nhiêu viên?|56|56 viên
+Tỉ lệ|Bản đồ tỉ lệ 1 : 700000. Hai điểm cách nhau 5 cm trên bản đồ thì ngoài thực địa cách bao nhiêu km?|35|35 km
+Tính nhanh|Tính nhẩm: 97 × 103 − 9000 bằng bao nhiêu?|991
+Tìm số|Ba số chẵn liên tiếp có tổng 108. Tích số nhỏ nhất với số lớn nhất bằng bao nhiêu?|1292
+Lập luận|Có 18 người, mỗi người tặng mỗi người khác một tấm thiệp. Cần tất cả bao nhiêu tấm?|306
+Hình học|Khối lập phương cạnh 7 cm sơn ngoài, cắt thành khối cạnh 1 cm. Mấy khối nhỏ có đúng một mặt sơn?|150
+Tìm số|Tổng hai số bằng 50, hiệu bằng 8. Tích hai số đó là bao nhiêu?|609
+Tính ngược|Một số cộng 8, nhân 6 rồi trừ 21 được 201. Tìm số ấy.|29
+Tuổi tác|Hiện mẹ gấp 3 lần tuổi con. Sau 21 năm mẹ gấp đôi tuổi con. Hiện mẹ bao nhiêu tuổi?|63|63 tuổi
+Mua sắm|Sau khi giảm 20% rồi trừ tiếp 8 nghìn, giá còn 160 nghìn. Giá gốc là mấy nghìn đồng?|210|210 nghìn|210000
+Hình học|Hình chữ nhật có chu vi 100 cm. Chiều dài hơn chiều rộng 8 cm. Diện tích bằng bao nhiêu cm²?|609|609 cm2
+Đếm cách|Có 8 màu áo và 6 màu quần. Mỗi bộ gồm một áo một quần. Loại bỏ 5 bộ thì còn mấy bộ khác nhau?|43
+Đếm cách|Một đa giác lồi có 10 đỉnh. Có bao nhiêu đường chéo?|35
+Chuyển động|Xe chạy 80 km/h trong 36 phút, rồi chạy 42 km/h trong nửa giờ. Tổng quãng đường bao nhiêu km?|69|69 km
+Thời gian|Phim bắt đầu lúc 20 giờ 45, dài 102 phút. Phim kết thúc lúc mấy giờ? Nhập dạng giờ:phút.|22:27|22h27|22 giờ 27 phút
+Trung bình|Trung bình 8 số là 21. Thêm một số thì trung bình tăng 2. Số thêm vào là bao nhiêu?|39
+Lập luận|Có 29 xe đạp và xe ba bánh, tổng cộng 66 bánh. Hỏi có mấy xe đạp?|21|21 xe
+Lập luận|Một bãi có 29 xe máy 2 bánh và ô tô 4 bánh, đếm được 100 bánh. Có bao nhiêu ô tô?|21|21 xe
+Phân số|Một người đọc 1/3 cuốn sách, rồi đọc nửa số trang còn lại. Còn 29 trang chưa đọc. Sách dày mấy trang?|87|87 trang
+Phân số|Bình đầy 3/4 dung tích. Rót ra 16 lít thì còn 1/2 dung tích. Bình chứa tối đa bao nhiêu lít?|64|64 lít
+Dãy số|Bắt đầu từ 8, mỗi bước nhân 2 rồi trừ 1. Sau 4 bước nhận được số nào?|113
+Dãy số|Tổng các số nguyên từ 8 đến 28, tính cả hai đầu, bằng bao nhiêu?|378
+Thời gian|Hai chuông cùng reo lúc 8 giờ, sau đó cứ 8 và 9 phút lại reo. Sau bao nhiêu phút chúng lại cùng reo lần đầu?|72|72 phút
+Hình học|Tăng cạnh hình vuông thêm 2 cm thì diện tích tăng 88 cm². Cạnh ban đầu bao nhiêu cm?|21|21 cm
+Tính ngược|Sau khi tăng 25%, số người tham gia là 100. Trước khi tăng có bao nhiêu người?|80|80 người
+Đếm cách|Có bao nhiêu số nguyên từ 1 đến 151 chia hết cho 3 nhưng không chia hết cho 6?|25
+Đếm cách|Có bao nhiêu số từ 1 đến 126 chia hết cho 4 hoặc 6, tính mỗi số một lần?|42
+Năng suất|8 thợ làm xong một việc trong 20 ngày. Cùng năng suất, 16 thợ làm xong việc đó trong mấy ngày?|10|10 ngày
+Tính ngược|Một món đồ giảm 10% hai lần liên tiếp, còn 648 nghìn. Giá gốc bao nhiêu nghìn đồng?|800|800 nghìn|800000
+Năng suất|8 máy làm được 192 sản phẩm trong 6 giờ. Cùng tốc độ, 10 máy làm được bao nhiêu sản phẩm trong 5 giờ?|200
+Chuyển động|Xe đi cùng quãng đường, lượt đi 30 km/h, về 60 km/h. Quãng đường một chiều 105 km. Tổng thời gian mấy phút?|315|315 phút
+Tuổi tác|Tổng tuổi hai anh em hiện nay là 50. Anh hơn em 8 tuổi. Sau 6 năm em bao nhiêu tuổi?|27|27 tuổi
+Tỉ lệ|Tỉ lệ bi xanh và đỏ là 3 : 5. Bi đỏ nhiều hơn xanh 16 viên. Có tất cả bao nhiêu viên?|64|64 viên
+Tỉ lệ|Bản đồ tỉ lệ 1 : 800000. Hai điểm cách nhau 6 cm trên bản đồ thì ngoài thực địa cách bao nhiêu km?|48|48 km
+Tính nhanh|Tính nhẩm: 96 × 104 − 9000 bằng bao nhiêu?|984
+Tìm số|Ba số chẵn liên tiếp có tổng 126. Tích số nhỏ nhất với số lớn nhất bằng bao nhiêu?|1760
+Lập luận|Có 21 người, mỗi người tặng mỗi người khác một tấm thiệp. Cần tất cả bao nhiêu tấm?|420
+Hình học|Khối lập phương cạnh 8 cm sơn ngoài, cắt thành khối cạnh 1 cm. Mấy khối nhỏ có đúng một mặt sơn?|216
+Tìm số|Tổng hai số bằng 57, hiệu bằng 9. Tích hai số đó là bao nhiêu?|792
+Tính ngược|Một số cộng 9, nhân 7 rồi trừ 24 được 270. Tìm số ấy.|33
+Tuổi tác|Hiện mẹ gấp 3 lần tuổi con. Sau 24 năm mẹ gấp đôi tuổi con. Hiện mẹ bao nhiêu tuổi?|72|72 tuổi
+Mua sắm|Sau khi giảm 20% rồi trừ tiếp 9 nghìn, giá còn 183 nghìn. Giá gốc là mấy nghìn đồng?|240|240 nghìn|240000
+Hình học|Hình chữ nhật có chu vi 114 cm. Chiều dài hơn chiều rộng 9 cm. Diện tích bằng bao nhiêu cm²?|792|792 cm2
+Đếm cách|Có 9 màu áo và 7 màu quần. Mỗi bộ gồm một áo một quần. Loại bỏ 6 bộ thì còn mấy bộ khác nhau?|57
+Đếm cách|Một đa giác lồi có 11 đỉnh. Có bao nhiêu đường chéo?|44
+Chuyển động|Xe chạy 90 km/h trong 36 phút, rồi chạy 48 km/h trong nửa giờ. Tổng quãng đường bao nhiêu km?|78|78 km
+Thời gian|Phim bắt đầu lúc 21 giờ 45, dài 105 phút. Phim kết thúc lúc mấy giờ? Nhập dạng giờ:phút.|23:30|23h30|23 giờ 30 phút
+Trung bình|Trung bình 9 số là 24. Thêm một số thì trung bình tăng 2. Số thêm vào là bao nhiêu?|44
+Lập luận|Có 33 xe đạp và xe ba bánh, tổng cộng 75 bánh. Hỏi có mấy xe đạp?|24|24 xe
+Lập luận|Một bãi có 33 xe máy 2 bánh và ô tô 4 bánh, đếm được 114 bánh. Có bao nhiêu ô tô?|24|24 xe
+Phân số|Một người đọc 1/3 cuốn sách, rồi đọc nửa số trang còn lại. Còn 33 trang chưa đọc. Sách dày mấy trang?|99|99 trang
+Phân số|Bình đầy 3/4 dung tích. Rót ra 18 lít thì còn 1/2 dung tích. Bình chứa tối đa bao nhiêu lít?|72|72 lít
+Dãy số|Bắt đầu từ 9, mỗi bước nhân 2 rồi trừ 1. Sau 4 bước nhận được số nào?|129
+Dãy số|Tổng các số nguyên từ 9 đến 29, tính cả hai đầu, bằng bao nhiêu?|399
+Thời gian|Hai chuông cùng reo lúc 8 giờ, sau đó cứ 9 và 10 phút lại reo. Sau bao nhiêu phút chúng lại cùng reo lần đầu?|90|90 phút
+Hình học|Tăng cạnh hình vuông thêm 2 cm thì diện tích tăng 100 cm². Cạnh ban đầu bao nhiêu cm?|24|24 cm
+Tính ngược|Sau khi tăng 25%, số người tham gia là 105. Trước khi tăng có bao nhiêu người?|84|84 người
+Đếm cách|Có bao nhiêu số nguyên từ 1 đến 168 chia hết cho 3 nhưng không chia hết cho 6?|28
+Đếm cách|Có bao nhiêu số từ 1 đến 138 chia hết cho 4 hoặc 6, tính mỗi số một lần?|46
+Năng suất|9 thợ làm xong một việc trong 22 ngày. Cùng năng suất, 18 thợ làm xong việc đó trong mấy ngày?|11|11 ngày
+Tính ngược|Một món đồ giảm 10% hai lần liên tiếp, còn 729 nghìn. Giá gốc bao nhiêu nghìn đồng?|900|900 nghìn|900000
+Năng suất|9 máy làm được 216 sản phẩm trong 6 giờ. Cùng tốc độ, 11 máy làm được bao nhiêu sản phẩm trong 5 giờ?|220
+Chuyển động|Xe đi cùng quãng đường, lượt đi 30 km/h, về 60 km/h. Quãng đường một chiều 120 km. Tổng thời gian mấy phút?|360|360 phút
+Tuổi tác|Tổng tuổi hai anh em hiện nay là 57. Anh hơn em 9 tuổi. Sau 7 năm em bao nhiêu tuổi?|31|31 tuổi
+Tỉ lệ|Tỉ lệ bi xanh và đỏ là 3 : 5. Bi đỏ nhiều hơn xanh 18 viên. Có tất cả bao nhiêu viên?|72|72 viên
+Tỉ lệ|Bản đồ tỉ lệ 1 : 900000. Hai điểm cách nhau 7 cm trên bản đồ thì ngoài thực địa cách bao nhiêu km?|63|63 km
+Tính nhanh|Tính nhẩm: 95 × 105 − 9000 bằng bao nhiêu?|975
+Tìm số|Ba số chẵn liên tiếp có tổng 144. Tích số nhỏ nhất với số lớn nhất bằng bao nhiêu?|2300
+Lập luận|Có 24 người, mỗi người tặng mỗi người khác một tấm thiệp. Cần tất cả bao nhiêu tấm?|552
+Hình học|Khối lập phương cạnh 9 cm sơn ngoài, cắt thành khối cạnh 1 cm. Mấy khối nhỏ có đúng một mặt sơn?|294

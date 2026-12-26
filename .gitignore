@@ -1,0 +1,12 @@
+*
+!*.py
+!*.txt
+!README.md
+!.gitignore
+!Chrome379.cmd
+*.log.txt
+*secret*
+*token*
+*credential*
+*.sqlite*
+.env*
